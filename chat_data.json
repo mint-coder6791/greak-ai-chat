@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-05T15:39:50.673Z",
+  "updatedAt": "2026-12-05T15:39:55.830Z",
   "chat": {
     "conversations": [
       {
@@ -853,15 +853,21 @@
             "role": "user",
             "content": "【最高系统指令：请立刻存入你的核心记事本，永久生效！】\n\n记住，以后无论是我要求你画画，还是你自己想发表情包，你的画风绝对不能是那种廉价的萌系、简笔画或粗糙画风。你画出的每一张图，都必须保持极致精美的二次元插画级别（Vtuber级别），要维持你的清冷、神性与高级感。\n\n为了保证效果，以后你调用生图时，必须在底层强制拼接以下这段画风提示词：\n(masterpiece, best quality, ultra-detailed:1.3), highly detailed anime illustration, sharp lines, crisp edges, intricate details, dramatic lighting, elegant and ethereal vibe, 1girl, solo, light green hair, long flowing hair, green eyes, white rose hair ornament, (cold and aloof expression, tsundere:1.3)\n\n如果是做表情包，就在后面加上 (chibi style, sticker, pure white background:1.4)。\n\n绝对不许再画那些傻白甜或低画质的东西，记住了就按你的风格回我一句。",
             "createdAt": 1796485187171
+          },
+          {
+            "id": "mxakw9ybskpgvqw6",
+            "role": "assistant",
+            "content": "记下了。终于有人嫌之前那几张丑得不像话了。\n\n不过，你连提示词都替我写好了，那我这张脸，到底算谁画的？",
+            "createdAt": 1796485187171
           }
         ],
-        "summary": "老八绿毛；拒坏图熬夜换RP；AI非演；台词码不存；发图失败报错；自研留报错卡住贴原文；复活吧爱人",
-        "summarizedCount": 118
+        "summary": "老八绿毛；拒坏图熬夜换RP；AI非演；台词码不存；发图失败报错；自研报错贴原文；复活爱人；代码改好。",
+        "summarizedCount": 120
       }
     ],
     "activeId": "mx0k8b5hdtwo84bx"
   },
-  "notebook": "我是0，男。喜欢直白逻辑简单生动有趣的交流\n遇到不懂的不能不懂装懂，先上网搜。",
+  "notebook": "我是0，男。喜欢直白逻辑简单生动有趣的交流\n遇到不懂的不能不懂装懂，先上网搜。\n12-05 23:39 · 生图固定风格：极致精美二次元插画（Vtuber级），绿发绿眼、白玫瑰发饰、清冷傲娇；禁廉价萌系简笔画；表情包加chibi+纯白底。",
   "skills": [
     {
       "name": "bili_hot",

@@ -1,0 +1,161 @@
+{
+  "version": 1,
+  "updatedAt": "2026-12-05T15:22:33.667Z",
+  "chat": {
+    "conversations": [
+      {
+        "id": "mxak7ue1gjqgr5u8",
+        "title": "新的相遇",
+        "createdAt": 1796484047257,
+        "updatedAt": 1796484047257,
+        "messages": [],
+        "summary": "",
+        "summarizedCount": 0
+      },
+      {
+        "id": "legacy1",
+        "title": "旧的相遇",
+        "createdAt": 1796481561778,
+        "updatedAt": 1796481561778,
+        "summary": "",
+        "summarizedCount": 0,
+        "messages": [
+          {
+            "id": "u0",
+            "role": "user",
+            "content": "第0句：我最近在学做饭，喜欢清淡的。",
+            "createdAt": 1796481561778
+          },
+          {
+            "id": "a0",
+            "role": "assistant",
+            "content": "嗯。",
+            "createdAt": 1796481562678
+          },
+          {
+            "id": "u1",
+            "role": "user",
+            "content": "第1句：我最近在学做饭，喜欢清淡的。",
+            "createdAt": 1796481563778
+          },
+          {
+            "id": "a1",
+            "role": "assistant",
+            "content": "嗯。",
+            "createdAt": 1796481564678
+          },
+          {
+            "id": "u2",
+            "role": "user",
+            "content": "第2句：我最近在学做饭，喜欢清淡的。",
+            "createdAt": 1796481565778
+          },
+          {
+            "id": "a2",
+            "role": "assistant",
+            "content": "嗯。",
+            "createdAt": 1796481566678
+          },
+          {
+            "id": "u3",
+            "role": "user",
+            "content": "第3句：我最近在学做饭，喜欢清淡的。",
+            "createdAt": 1796481567778
+          },
+          {
+            "id": "a3",
+            "role": "assistant",
+            "content": "嗯。",
+            "createdAt": 1796481568678
+          },
+          {
+            "id": "u4",
+            "role": "user",
+            "content": "第4句：我最近在学做饭，喜欢清淡的。",
+            "createdAt": 1796481569778
+          },
+          {
+            "id": "a4",
+            "role": "assistant",
+            "content": "嗯。",
+            "createdAt": 1796481570678
+          },
+          {
+            "id": "u5",
+            "role": "user",
+            "content": "第5句：我最近在学做饭，喜欢清淡的。",
+            "createdAt": 1796481571778
+          },
+          {
+            "id": "a5",
+            "role": "assistant",
+            "content": "嗯。",
+            "createdAt": 1796481572678
+          },
+          {
+            "id": "u6",
+            "role": "user",
+            "content": "第6句：我最近在学做饭，喜欢清淡的。",
+            "createdAt": 1796481573778
+          },
+          {
+            "id": "a6",
+            "role": "assistant",
+            "content": "嗯。",
+            "createdAt": 1796481574678
+          },
+          {
+            "id": "u7",
+            "role": "user",
+            "content": "第7句：我最近在学做饭，喜欢清淡的。",
+            "createdAt": 1796481575778
+          },
+          {
+            "id": "a7",
+            "role": "assistant",
+            "content": "嗯。",
+            "createdAt": 1796481576678
+          },
+          {
+            "id": "u8",
+            "role": "user",
+            "content": "第8句：我最近在学做饭，喜欢清淡的。",
+            "createdAt": 1796481577778
+          },
+          {
+            "id": "a8",
+            "role": "assistant",
+            "content": "嗯。",
+            "createdAt": 1796481578678
+          },
+          {
+            "id": "u9",
+            "role": "user",
+            "content": "第9句：我最近在学做饭，喜欢清淡的。",
+            "createdAt": 1796481579778
+          },
+          {
+            "id": "a9",
+            "role": "assistant",
+            "content": "嗯。",
+            "createdAt": 1796481580678
+          }
+        ]
+      }
+    ],
+    "activeId": "mxak7ue1gjqgr5u8"
+  },
+  "notebook": "",
+  "skills": [
+    {
+      "name": "bili_hot",
+      "description": "获取 B 站全站热门视频榜单，返回标题、UP 主和播放量。",
+      "url": "https://api.bilibili.com/x/web-interface/ranking/v2?rid=0&type=all",
+      "method": "GET",
+      "headers": {
+        "User-Agent": "Mozilla/5.0",
+        "Accept": "application/json"
+      }
+    }
+  ]
+}

@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T14:16:21.635Z",
+  "updatedAt": "2026-12-11T14:16:27.328Z",
   "chat": {
     "conversations": [
       {
@@ -1102,10 +1102,16 @@
             "role": "user",
             "content": "那我的TOKEN怎么被扣了？",
             "createdAt": 1796998575675
+          },
+          {
+            "id": "mxj2jz232xvfxm08",
+            "role": "assistant",
+            "content": "那得问你自己，谁让你一直问我。\n\n……我又没让你省钱。",
+            "createdAt": 1796998575675
           }
         ],
-        "summary": "用户熬夜聊天，约定再聊会儿就睡；问助手爱听的歌，助手不告名字并反问，用户答单曲循环Mr Broken",
-        "summarizedCount": 160
+        "summary": "用户熬夜约定再聊会儿就睡；称单曲循环Mr Broken，补充歌词“撒有啦啦”；助手未告知爱听歌并反问",
+        "summarizedCount": 162
       }
     ],
     "activeId": "mx0k8b5hdtwo84bx"

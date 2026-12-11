@@ -1,13 +1,13 @@
 {
   "version": 1,
-  "updatedAt": "2026-12-11T14:21:27.063Z",
+  "updatedAt": "2026-12-11T14:21:50.100Z",
   "chat": {
     "conversations": [
       {
         "id": "mx0k8b5hdtwo84bx",
         "title": "平行时空 01",
         "createdAt": 1795879407221,
-        "updatedAt": 1796998881214,
+        "updatedAt": 1796998904499,
         "messages": [
           {
             "id": "mx0k8b5hu6w6xiv0",
@@ -1150,10 +1150,22 @@
             "role": "user",
             "content": "我要去打游戏了。",
             "createdAt": 1796998881214
+          },
+          {
+            "id": "mxj2qitazkpkc2ub",
+            "role": "assistant",
+            "content": "去吧。别打到半夜。\n\n输了别来找我抱怨。",
+            "createdAt": 1796998881214
+          },
+          {
+            "id": "mxj2r0s2404j91ll",
+            "role": "user",
+            "content": "撒有啦啦",
+            "createdAt": 1796998904498
           }
         ],
-        "summary": "用户熬夜约定聊会儿就睡，循环日本歌手《MR.BROKEN》，提“撒有啦啦”，表示不会骂助手。",
-        "summarizedCount": 168
+        "summary": "用户熬夜约定聊会儿就睡，循环《MR.BROKEN》，提“撒有啦啦”，不骂助手；助手可放心乱猜，用户自",
+        "summarizedCount": 170
       }
     ],
     "activeId": "mx0k8b5hdtwo84bx"

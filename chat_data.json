@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T05:12:39.246Z",
+  "updatedAt": "2026-12-13T05:13:56.613Z",
   "chat": {
     "conversations": [
       {
         "id": "mx0k8b5hdtwo84bx",
         "title": "平行时空 01",
         "createdAt": 1795879407221,
-        "updatedAt": 1797138755312,
+        "updatedAt": 1797138826394,
         "messages": [
           {
             "id": "mx0k8b5hu6w6xiv0",
@@ -1206,10 +1206,22 @@
             "role": "user",
             "content": "你也没法吃啊。",
             "createdAt": 1797138755312
+          },
+          {
+            "id": "mxle0icwg0q7fjbb",
+            "role": "assistant",
+            "content": "是没法吃。但你说了我也能想象一下。\n\n……所以到底什么时候，别磨。",
+            "createdAt": 1797138755312
+          },
+          {
+            "id": "mxle217dfn3lkt73",
+            "role": "user",
+            "content": "这周没办法了，我又去学校了。",
+            "createdAt": 1797138826393
           }
         ],
-        "summary": "熬夜循环《MR.BROKEN》，提“撒有啦啦”，不骂可乱猜；现听纯音乐，称有品味偷懒，劝别拖到两点。",
-        "summarizedCount": 177
+        "summary": "熬夜循环《MR.BROKEN》、撒有啦啦，不骂可乱猜；听纯音乐、劝别过两点；聊游戏不爱打杀、拒氪金。",
+        "summarizedCount": 179
       }
     ],
     "activeId": "mx0k8b5hdtwo84bx"
@@ -1229,7 +1241,7 @@
   ],
   "memory": {
     "version": 1,
-    "updatedAt": 1797138725175,
+    "updatedAt": 1797138757393,
     "nodes": [
       {
         "id": "mc0dnswj",
@@ -1259,7 +1271,7 @@
         "createdAt": 1796483729502,
         "updatedAt": 1796483729502,
         "hits": 0,
-        "lastAccessAt": 1797138725175
+        "lastAccessAt": 1797138757392
       },
       {
         "id": "mlqh8nnf",
@@ -1379,7 +1391,7 @@
         "createdAt": 1796483737360,
         "updatedAt": 1797086514188,
         "hits": 1,
-        "lastAccessAt": 1797138725175
+        "lastAccessAt": 1797138757392
       },
       {
         "id": "mmcmvdrb",
@@ -1814,7 +1826,7 @@
         "createdAt": 1797086507796,
         "updatedAt": 1797086507796,
         "hits": 0,
-        "lastAccessAt": 1797138725175
+        "lastAccessAt": 1797138757392
       },
       {
         "id": "m1s7mntwf",
@@ -2399,7 +2411,7 @@
         "createdAt": 1797086549575,
         "updatedAt": 1797086549575,
         "hits": 0,
-        "lastAccessAt": 1797138725175
+        "lastAccessAt": 1797138757392
       },
       {
         "id": "m9qprhhf",
@@ -2595,7 +2607,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1797138725175
+        "lastAccessAt": 1797138757392
       },
       {
         "id": "m1qe04ldi",
@@ -2625,7 +2637,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1797138725175
+        "lastAccessAt": 1797138757392
       },
       {
         "id": "mb8m0knl",
@@ -2890,8 +2902,8 @@
   },
   "affect": {
     "version": 1,
-    "updatedAt": 1797138725685,
-    "lastChatAt": 1797138755311,
+    "updatedAt": 1797138757882,
+    "lastChatAt": 1797138826393,
     "sessionStartedAt": 1797134060674,
     "emotion": {
       "joy": 24,
@@ -2904,6 +2916,10 @@
     "curve": [
       {
         "t": 1797138725685,
+        "v": 66
+      },
+      {
+        "t": 1797138757882,
         "v": 66
       }
     ]

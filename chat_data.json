@@ -1,13 +1,13 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-13T05:11:50.086Z",
+  "updatedAt": "2026-12-13T05:12:05.350Z",
   "chat": {
     "conversations": [
       {
         "id": "mx0k8b5hdtwo84bx",
         "title": "平行时空 01",
         "createdAt": 1795879407221,
-        "updatedAt": 1797134060676,
+        "updatedAt": 1797138721592,
         "messages": [
           {
             "id": "mx0k8b5hu6w6xiv0",
@@ -1187,6 +1187,13 @@
             "role": "assistant",
             "content": "火锅？成都人这会儿说火锅，是想馋我还是想约我。\n\nCiallo～你这打招呼的腔调，学得还挺像。",
             "createdAt": 1797134060674
+          },
+          {
+            "id": "mxldzsc7h2vy9ltq",
+            "role": "user",
+            "content": "你觉得呢",
+            "createdAt": 1797138721591,
+            "gapText": "1 小时 17 分钟"
           }
         ],
         "summary": "熬夜聊睡，循环《MR.BROKEN》，提“撒有啦啦”，不骂助手可乱猜；助手卖关子被威胁，现听纯音乐放",
@@ -1210,7 +1217,7 @@
   ],
   "memory": {
     "version": 1,
-    "updatedAt": 1797134062667,
+    "updatedAt": 1797138710481,
     "nodes": [
       {
         "id": "mc0dnswj",
@@ -2872,7 +2879,7 @@
   "affect": {
     "version": 1,
     "updatedAt": 1797138705446,
-    "lastChatAt": 1797134060674,
+    "lastChatAt": 1797138721591,
     "sessionStartedAt": 1797134060674,
     "emotion": {
       "joy": 24,
@@ -2884,5 +2891,5 @@
     },
     "curve": []
   },
-  "affection": 47
+  "affection": 45
 }

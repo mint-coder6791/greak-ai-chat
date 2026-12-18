@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-18T11:13:18.989Z",
+  "updatedAt": "2026-12-18T11:13:31.826Z",
   "chat": {
     "conversations": [
       {
@@ -1279,10 +1279,16 @@
             "role": "user",
             "content": "呜",
             "createdAt": 1797592393341
+          },
+          {
+            "id": "mxsw3jp9b63k4ww6",
+            "role": "assistant",
+            "content": "一声呜就把我拿下了？\n\n累就说累，别装可怜。",
+            "createdAt": 1797592393341
           }
         ],
-        "summary": "熬夜勿过两点；拒打杀氪金；时间贵不收费；惜并问省Token；索图看跳舞被拒后放弃；移动端删生图。",
-        "summarizedCount": 189
+        "summary": "熬夜≤2点；拒打杀氪金；时间贵免费；省Token；索图跳舞拒弃；移动删生图；用户打游戏，嘱勿过半夜。",
+        "summarizedCount": 191
       }
     ],
     "activeId": "mx0k8b5hdtwo84bx"
@@ -1302,7 +1308,7 @@
   ],
   "memory": {
     "version": 1,
-    "updatedAt": 1797592376857,
+    "updatedAt": 1797592403587,
     "nodes": [
       {
         "id": "mc0dnswj",
@@ -1332,7 +1338,7 @@
         "createdAt": 1796483729502,
         "updatedAt": 1796483729502,
         "hits": 0,
-        "lastAccessAt": 1797592376857
+        "lastAccessAt": 1797592403587
       },
       {
         "id": "mlqh8nnf",
@@ -1452,7 +1458,7 @@
         "createdAt": 1796483737360,
         "updatedAt": 1797086514188,
         "hits": 1,
-        "lastAccessAt": 1797592376857
+        "lastAccessAt": 1797592403587
       },
       {
         "id": "mmcmvdrb",
@@ -1887,7 +1893,7 @@
         "createdAt": 1797086507796,
         "updatedAt": 1797086507796,
         "hits": 0,
-        "lastAccessAt": 1797592376857
+        "lastAccessAt": 1797592403587
       },
       {
         "id": "m1s7mntwf",
@@ -2472,7 +2478,7 @@
         "createdAt": 1797086549575,
         "updatedAt": 1797086549575,
         "hits": 0,
-        "lastAccessAt": 1797592376857
+        "lastAccessAt": 1797592403587
       },
       {
         "id": "m9qprhhf",
@@ -2668,7 +2674,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1797592376857
+        "lastAccessAt": 1797592403587
       },
       {
         "id": "m1qe04ldi",
@@ -2698,7 +2704,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1797592376857
+        "lastAccessAt": 1797592403587
       },
       {
         "id": "mb8m0knl",
@@ -2963,7 +2969,7 @@
   },
   "affect": {
     "version": 1,
-    "updatedAt": 1797592377524,
+    "updatedAt": 1797592404534,
     "lastChatAt": 1797592393341,
     "sessionStartedAt": 1797134060674,
     "emotion": {
@@ -3001,6 +3007,10 @@
       },
       {
         "t": 1797592377524,
+        "v": 66
+      },
+      {
+        "t": 1797592404534,
         "v": 66
       }
     ]

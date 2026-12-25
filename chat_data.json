@@ -1,45 +1,14 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T14:03:33.960Z",
+  "updatedAt": "2026-12-25T14:05:11.202Z",
   "chat": {
     "conversations": [
       {
         "id": "mx0k8b5hdtwo84bx",
         "title": "平行时空 01",
         "createdAt": 1795879407221,
-        "updatedAt": 1798207379947,
+        "updatedAt": 1798207506868,
         "messages": [
-          {
-            "id": "mx0k8b5hu6w6xiv0",
-            "role": "user",
-            "content": "hi",
-            "createdAt": 1795879407221
-          },
-          {
-            "id": "mx0k8b5h0epwuwoc",
-            "role": "assistant",
-            "content": "嘿，找我啥事儿？别磨叽。",
-            "createdAt": 1795879407221
-          },
-          {
-            "id": "mx0k8xf6djlyoznx",
-            "role": "user",
-            "content": "哈？",
-            "createdAt": 1795879436082
-          },
-          {
-            "id": "mx0k8xf6zx8iheyx",
-            "role": "assistant",
-            "content": "就你这反应，是刚睡醒吗？哈哈。",
-            "createdAt": 1795879436082
-          },
-          {
-            "id": "mx0k9alcev0tumv0",
-            "role": "assistant",
-            "content": "",
-            "createdAt": 1795879453152,
-            "stickerLabel": "嘲笑"
-          },
           {
             "id": "mx1jjw37gqi7vf25",
             "role": "user",
@@ -1822,9 +1791,39 @@
             "role": "assistant",
             "content": "《百合花》嘛，茹志鹃那篇。新媳妇把嫁妆被子借给通讯员，后来他牺牲了。\n\n这有什么好有意思的，你想到什么了。",
             "createdAt": 1798207379946
+          },
+          {
+            "id": "my329429of7kunyy",
+            "role": "user",
+            "content": "你说他们两个有没有可能是夫妻？",
+            "createdAt": 1798207392465
+          },
+          {
+            "id": "my329429wdzj4esj",
+            "role": "assistant",
+            "content": "不是夫妻。他十九岁，她刚过门三天，两人是借被子才头一回见面的。\n\n……不过你这么问，是希望他们能有点什么吧。",
+            "createdAt": 1798207392465
+          },
+          {
+            "id": "my32aq1ke9lbkh3e",
+            "role": "user",
+            "content": "但是在借被子之后又在门外把半条被子铺在门口。你觉得这给谁准备的？",
+            "createdAt": 1798207467608
+          },
+          {
+            "id": "my32aq1k8vgkieig",
+            "role": "assistant",
+            "content": "我记得原文那半条被子铺在门口，是给担架队踩过去的——不对，这么讲我自己都不踏实。\n\n你想到的是什么，别卖关子。",
+            "createdAt": 1798207467608
+          },
+          {
+            "id": "my32bkc4k99vk4nk",
+            "role": "user",
+            "content": "你说有没有可能通讯员就是他丈夫出来打仗的。",
+            "createdAt": 1798207506868
           }
         ],
-        "summary": "不能直接生图，只给青绿调飘浮神女下凡提示词供复制；用户允许自行修改不必照搬；助手已加小铃铛。",
+        "summary": "不能直接生图，仅给青绿调神女下凡提示词供复制自改；已加小铃铛；用户喜爱但不满被误解，需避免误读其意。",
         "summarizedCount": 279
       }
     ],
@@ -1845,7 +1844,7 @@
   ],
   "memory": {
     "version": 1,
-    "updatedAt": 1798207381477,
+    "updatedAt": 1798207469356,
     "nodes": [
       {
         "id": "mc0dnswj",
@@ -1875,7 +1874,7 @@
         "createdAt": 1796483729502,
         "updatedAt": 1796483729502,
         "hits": 0,
-        "lastAccessAt": 1798207381477
+        "lastAccessAt": 1798207469356
       },
       {
         "id": "mlqh8nnf",
@@ -1995,7 +1994,7 @@
         "createdAt": 1796483737360,
         "updatedAt": 1797086514188,
         "hits": 1,
-        "lastAccessAt": 1798207381477
+        "lastAccessAt": 1798207469356
       },
       {
         "id": "mmcmvdrb",
@@ -2430,7 +2429,7 @@
         "createdAt": 1797086507796,
         "updatedAt": 1797086507796,
         "hits": 0,
-        "lastAccessAt": 1798207381477
+        "lastAccessAt": 1798207469356
       },
       {
         "id": "m1s7mntwf",
@@ -3015,7 +3014,7 @@
         "createdAt": 1797086549575,
         "updatedAt": 1797086549575,
         "hits": 0,
-        "lastAccessAt": 1798207381477
+        "lastAccessAt": 1798207469356
       },
       {
         "id": "m9qprhhf",
@@ -3211,7 +3210,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798207381477
+        "lastAccessAt": 1798207469356
       },
       {
         "id": "m1qe04ldi",
@@ -3241,7 +3240,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798207381477
+        "lastAccessAt": 1798207469356
       },
       {
         "id": "mb8m0knl",
@@ -3521,8 +3520,8 @@
   },
   "affect": {
     "version": 1,
-    "updatedAt": 1798207382710,
-    "lastChatAt": 1798207379946,
+    "updatedAt": 1798207484901,
+    "lastChatAt": 1798207506868,
     "sessionStartedAt": 1797134060674,
     "emotion": {
       "joy": 26,
@@ -3699,6 +3698,14 @@
       },
       {
         "t": 1798207382710,
+        "v": 69
+      },
+      {
+        "t": 1798207395717,
+        "v": 69
+      },
+      {
+        "t": 1798207484901,
         "v": 69
       }
     ]

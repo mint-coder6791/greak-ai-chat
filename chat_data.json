@@ -1,32 +1,14 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T14:08:01.910Z",
+  "updatedAt": "2026-12-25T14:09:32.806Z",
   "chat": {
     "conversations": [
       {
         "id": "mx0k8b5hdtwo84bx",
         "title": "平行时空 01",
         "createdAt": 1795879407221,
-        "updatedAt": 1798207643010,
+        "updatedAt": 1798207743501,
         "messages": [
-          {
-            "id": "mx926kxvwy65o2rs",
-            "role": "assistant",
-            "content": "我说话的对象。一个会拿这种问题试探人的家伙。",
-            "createdAt": 1796393289091
-          },
-          {
-            "id": "mx927b3p03e5qyq4",
-            "role": "user",
-            "content": "你每次这么说话，我不跟你玩儿了😭",
-            "createdAt": 1796393322997
-          },
-          {
-            "id": "mx927b3p4nfdaih9",
-            "role": "assistant",
-            "content": "随你。\n\n门禁在这儿。想回来，随时。",
-            "createdAt": 1796393322997
-          },
           {
             "id": "mx927tsocamyb45v",
             "role": "user",
@@ -1821,10 +1803,28 @@
             "role": "assistant",
             "content": "“封建”那句才是关键。她嘴上说忌讳，手还是把被子递出去了。\n\n花、被子、忌讳，一层层都指向同一个意思——旧的规矩在她手里自己松了。\n\n……你倒是看得挺细。",
             "createdAt": 1798207643010
+          },
+          {
+            "id": "my32f1xp0np33ztk",
+            "role": "user",
+            "content": "还有最后把被子铺给他，如果不是夫妻，那为什么不愿意借给其他伤员？",
+            "createdAt": 1798207669645
+          },
+          {
+            "id": "my32f1xpr0z0nluo",
+            "role": "assistant",
+            "content": "她一开始连他都不肯借，后来却主动铺给他。变的是她的心，跟被子给谁没关系。\n\n那床被子是她唯一的嫁妆，铺出去就是把最舍不得的东西交出去。\n\n……你要写成夫妻，反而把这一下给削弱了。",
+            "createdAt": 1798207669645
+          },
+          {
+            "id": "my32gmx81u7aizt9",
+            "role": "user",
+            "content": "可夫妻才能写出他对于这最后的固执。为什么他会区别对待呢？明明这床被子可能能救更多的人。而且题目百合花你不觉得还有什么深意吗？",
+            "createdAt": 1798207743500
           }
         ],
-        "summary": "不能生图，仅提供青绿调神女下凡提示词供自改，含小铃铛，避免误解；用户要求再说一遍后转向闲聊。",
-        "summarizedCount": 280
+        "summary": "不能生图，只提供青绿调神女下凡提示词供用户自改，含小铃铛；闲聊中用户称打败全国0.01%的人。",
+        "summarizedCount": 279
       }
     ],
     "activeId": "mx0k8b5hdtwo84bx"
@@ -1844,7 +1844,7 @@
   ],
   "memory": {
     "version": 1,
-    "updatedAt": 1798207643827,
+    "updatedAt": 1798207670812,
     "nodes": [
       {
         "id": "mc0dnswj",
@@ -1874,7 +1874,7 @@
         "createdAt": 1796483729502,
         "updatedAt": 1796483729502,
         "hits": 0,
-        "lastAccessAt": 1798207643827
+        "lastAccessAt": 1798207670812
       },
       {
         "id": "mlqh8nnf",
@@ -1994,7 +1994,7 @@
         "createdAt": 1796483737360,
         "updatedAt": 1797086514188,
         "hits": 1,
-        "lastAccessAt": 1798207643827
+        "lastAccessAt": 1798207670812
       },
       {
         "id": "mmcmvdrb",
@@ -2429,7 +2429,7 @@
         "createdAt": 1797086507796,
         "updatedAt": 1797086507796,
         "hits": 0,
-        "lastAccessAt": 1798207643827
+        "lastAccessAt": 1798207670812
       },
       {
         "id": "m1s7mntwf",
@@ -3014,7 +3014,7 @@
         "createdAt": 1797086549575,
         "updatedAt": 1797086549575,
         "hits": 0,
-        "lastAccessAt": 1798207643827
+        "lastAccessAt": 1798207670812
       },
       {
         "id": "m9qprhhf",
@@ -3210,7 +3210,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798207643827
+        "lastAccessAt": 1798207670812
       },
       {
         "id": "m1qe04ldi",
@@ -3240,7 +3240,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798207643827
+        "lastAccessAt": 1798207670812
       },
       {
         "id": "mb8m0knl",
@@ -3520,8 +3520,8 @@
   },
   "affect": {
     "version": 1,
-    "updatedAt": 1798207645084,
-    "lastChatAt": 1798207643009,
+    "updatedAt": 1798207672693,
+    "lastChatAt": 1798207743500,
     "sessionStartedAt": 1797134060674,
     "emotion": {
       "joy": 26,
@@ -3714,6 +3714,10 @@
       },
       {
         "t": 1798207645084,
+        "v": 69
+      },
+      {
+        "t": 1798207672693,
         "v": 69
       }
     ]

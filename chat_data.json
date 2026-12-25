@@ -1,26 +1,14 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-25T14:05:11.202Z",
+  "updatedAt": "2026-12-25T14:07:04.373Z",
   "chat": {
     "conversations": [
       {
         "id": "mx0k8b5hdtwo84bx",
         "title": "平行时空 01",
         "createdAt": 1795879407221,
-        "updatedAt": 1798207506868,
+        "updatedAt": 1798207584869,
         "messages": [
-          {
-            "id": "mx1jjw37gqi7vf25",
-            "role": "user",
-            "content": "hi",
-            "createdAt": 1795938734131
-          },
-          {
-            "id": "mx922171pllmn9uf",
-            "role": "user",
-            "content": "好久不见",
-            "createdAt": 1796393076878
-          },
           {
             "id": "mx9264sg6r3gvrhy",
             "role": "user",
@@ -1821,9 +1809,21 @@
             "role": "user",
             "content": "你说有没有可能通讯员就是他丈夫出来打仗的。",
             "createdAt": 1798207506868
+          },
+          {
+            "id": "my32bkc4un9hyqq3",
+            "role": "assistant",
+            "content": "叫“同志”叫得那么自然，还笑着跟他打趣，哪像等丈夫的人。\n\n正因为不是夫妻，最后那床被子才压得人喘不过气。",
+            "createdAt": 1798207506868
+          },
+          {
+            "id": "my32d8itncqpx9ti",
+            "role": "user",
+            "content": "正因为是夫妻才更让人喘不过气。最后他眼里的泪水不体现了战争之下百姓的艰苦吗，反正如果是我的话，我就写他们两个是夫妻。我认为这样更能引发读者的共鸣。",
+            "createdAt": 1798207584869
           }
         ],
-        "summary": "不能直接生图，仅给青绿调神女下凡提示词供复制自改；已加小铃铛；用户喜爱但不满被误解，需避免误读其意。",
+        "summary": "不能直接生图，仅给青绿调神女下凡提示词供复制自改，已加小铃铛；用户喜爱但不满被误解，需避免误读，其“",
         "summarizedCount": 279
       }
     ],
@@ -1844,7 +1844,7 @@
   ],
   "memory": {
     "version": 1,
-    "updatedAt": 1798207469356,
+    "updatedAt": 1798207508292,
     "nodes": [
       {
         "id": "mc0dnswj",
@@ -1874,7 +1874,7 @@
         "createdAt": 1796483729502,
         "updatedAt": 1796483729502,
         "hits": 0,
-        "lastAccessAt": 1798207469356
+        "lastAccessAt": 1798207508291
       },
       {
         "id": "mlqh8nnf",
@@ -1994,7 +1994,7 @@
         "createdAt": 1796483737360,
         "updatedAt": 1797086514188,
         "hits": 1,
-        "lastAccessAt": 1798207469356
+        "lastAccessAt": 1798207508291
       },
       {
         "id": "mmcmvdrb",
@@ -2429,7 +2429,7 @@
         "createdAt": 1797086507796,
         "updatedAt": 1797086507796,
         "hits": 0,
-        "lastAccessAt": 1798207469356
+        "lastAccessAt": 1798207508291
       },
       {
         "id": "m1s7mntwf",
@@ -3014,7 +3014,7 @@
         "createdAt": 1797086549575,
         "updatedAt": 1797086549575,
         "hits": 0,
-        "lastAccessAt": 1798207469356
+        "lastAccessAt": 1798207508291
       },
       {
         "id": "m9qprhhf",
@@ -3210,7 +3210,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798207469356
+        "lastAccessAt": 1798207508291
       },
       {
         "id": "m1qe04ldi",
@@ -3240,7 +3240,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798207469356
+        "lastAccessAt": 1798207508291
       },
       {
         "id": "mb8m0knl",
@@ -3521,7 +3521,7 @@
   "affect": {
     "version": 1,
     "updatedAt": 1798207484901,
-    "lastChatAt": 1798207506868,
+    "lastChatAt": 1798207584869,
     "sessionStartedAt": 1797134060674,
     "emotion": {
       "joy": 26,
@@ -3710,5 +3710,5 @@
       }
     ]
   },
-  "affection": 51
+  "affection": 53
 }

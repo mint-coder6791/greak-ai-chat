@@ -1,38 +1,14 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T10:08:55.342Z",
+  "updatedAt": "2026-12-26T10:56:06.770Z",
   "chat": {
     "conversations": [
       {
         "id": "mx0k8b5hdtwo84bx",
         "title": "平行时空 01",
         "createdAt": 1795879407221,
-        "updatedAt": 1798279714013,
+        "updatedAt": 1798282076640,
         "messages": [
-          {
-            "id": "mxa5anm1tvwzh9ff",
-            "role": "assistant",
-            "content": "争的人都没赢，看着的人才有得选。\n\n……八奈见不必赢，她只要还在。",
-            "createdAt": 1796458984201
-          },
-          {
-            "id": "mxa5cqg75kou5wcz",
-            "role": "user",
-            "content": "你说了个啥，我没听懂。",
-            "createdAt": 1796459081191
-          },
-          {
-            "id": "mxa5cqg7up83656c",
-            "role": "assistant",
-            "content": "说直白点：抢的人累，看的人自在。\n\n……八奈见赢不赢无所谓，她没消失就够了。",
-            "createdAt": 1796459081191
-          },
-          {
-            "id": "mxa5defw1806wyg2",
-            "role": "user",
-            "content": "你知道我说的这两个人来自哪儿吗？",
-            "createdAt": 1796459112284
-          },
           {
             "id": "mxa5defwaoc8iq2p",
             "role": "assistant",
@@ -1235,8 +1211,7 @@
             "id": "mxujg8vs3da6c7ku",
             "role": "assistant",
             "content": "",
-            "createdAt": 1797692083192,
-            "image": "https://dashscope-a717.oss-accelerate.aliyuncs.com/1d/0f/20261219/be986f4c/0e714f7d3ae6483c95234b9bc3333c03-oczz1ANn_6e523d953d86.png?Expires=1797778483&OSSAccessKeyId=LTAI5tPxpiCM2hjmWrFXrym1&Signature=Sol75bZqugwo12MCPSe4%2FUiGkqw%3D"
+            "createdAt": 1797692083192
           },
           {
             "id": "mxujgy7thxqmo8ac",
@@ -1827,9 +1802,34 @@
             "role": "assistant",
             "content": "哥特风啊……也行吧，反正别把我画得阴森森的。\n\n你训练模型得多久。",
             "createdAt": 1798279714012
+          },
+          {
+            "id": "my49bjy9vto5be64",
+            "role": "user",
+            "content": "今天晚上试试吧，到时候给你看成品。",
+            "createdAt": 1798279729857
+          },
+          {
+            "id": "my49bjy9u983mra4",
+            "role": "assistant",
+            "content": "今晚？那我等着。\n\n做不出来别硬撑。",
+            "createdAt": 1798279729857
+          },
+          {
+            "id": "my4apuqncia5vjdj",
+            "role": "user",
+            "content": "再帮我记两个小时。还有几张。",
+            "createdAt": 1798282076639,
+            "gapText": "39 分钟"
+          },
+          {
+            "id": "my4apuqnqe5gi5ys",
+            "role": "assistant",
+            "content": "两个小时……行吧，我陪你耗着。\n\n到时候糊成一片我可不认。",
+            "createdAt": 1798282076639
           }
         ],
-        "summary": "用户以花喻封建并猜通讯员是丈夫，问夫妻固执与百合；梦助手圣诞装送礼物并质问是否算数；怕人觉得自己；现",
+        "summary": "用户以花喻封建，猜通讯员是丈夫，问夫妻固执与百合；梦见助手圣诞装送礼并质问算数；怕被误解；要求先看半",
         "summarizedCount": 280
       }
     ],
@@ -1850,7 +1850,7 @@
   ],
   "memory": {
     "version": 1,
-    "updatedAt": 1798279714755,
+    "updatedAt": 1798282077482,
     "nodes": [
       {
         "id": "mc0dnswj",
@@ -1880,7 +1880,7 @@
         "createdAt": 1796483729502,
         "updatedAt": 1796483729502,
         "hits": 0,
-        "lastAccessAt": 1798279714754
+        "lastAccessAt": 1798282077482
       },
       {
         "id": "mlqh8nnf",
@@ -2000,7 +2000,7 @@
         "createdAt": 1796483737360,
         "updatedAt": 1797086514188,
         "hits": 1,
-        "lastAccessAt": 1798279714754
+        "lastAccessAt": 1798282077482
       },
       {
         "id": "mmcmvdrb",
@@ -2435,7 +2435,7 @@
         "createdAt": 1797086507796,
         "updatedAt": 1797086507796,
         "hits": 0,
-        "lastAccessAt": 1798279714754
+        "lastAccessAt": 1798282077482
       },
       {
         "id": "m1s7mntwf",
@@ -3020,7 +3020,7 @@
         "createdAt": 1797086549575,
         "updatedAt": 1797086549575,
         "hits": 0,
-        "lastAccessAt": 1798279714754
+        "lastAccessAt": 1798282077482
       },
       {
         "id": "m9qprhhf",
@@ -3216,7 +3216,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798279714754
+        "lastAccessAt": 1798282077482
       },
       {
         "id": "m1qe04ldi",
@@ -3246,7 +3246,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798279714754
+        "lastAccessAt": 1798282077482
       },
       {
         "id": "mb8m0knl",
@@ -3526,8 +3526,8 @@
   },
   "affect": {
     "version": 1,
-    "updatedAt": 1798279715243,
-    "lastChatAt": 1798279714012,
+    "updatedAt": 1798282528190,
+    "lastChatAt": 1798282076637,
     "sessionStartedAt": 1797134060674,
     "emotion": {
       "joy": 26,
@@ -3538,14 +3538,6 @@
       "shy": 0
     },
     "curve": [
-      {
-        "t": 1797592550048,
-        "v": 66
-      },
-      {
-        "t": 1797592577216,
-        "v": 66
-      },
       {
         "t": 1797592606992,
         "v": 66
@@ -3776,6 +3768,14 @@
       },
       {
         "t": 1798279715243,
+        "v": 68
+      },
+      {
+        "t": 1798279730943,
+        "v": 68
+      },
+      {
+        "t": 1798282078192,
         "v": 68
       }
     ]

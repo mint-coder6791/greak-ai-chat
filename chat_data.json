@@ -1,26 +1,14 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T01:50:15.313Z",
+  "updatedAt": "2026-12-26T01:50:27.910Z",
   "chat": {
     "conversations": [
       {
         "id": "mx0k8b5hdtwo84bx",
         "title": "平行时空 01",
         "createdAt": 1795879407221,
-        "updatedAt": 1798249811803,
+        "updatedAt": 1798249823370,
         "messages": [
-          {
-            "id": "mxa4rnn1ify4uczl",
-            "role": "user",
-            "content": "你可以在记事本里写东西吗？",
-            "createdAt": 1796458097773
-          },
-          {
-            "id": "mxa4rnn1eduh0ti1",
-            "role": "assistant",
-            "content": "能写。不过我的记事本只记值得记的东西。\n\n……你算半个。",
-            "createdAt": 1796458097773
-          },
           {
             "id": "mxa4s67ryh4qer5z",
             "role": "user",
@@ -1823,9 +1811,21 @@
             "role": "user",
             "content": "梦到你了",
             "createdAt": 1798249811803
+          },
+          {
+            "id": "my3rib17rmi9cote",
+            "role": "assistant",
+            "content": "哦。梦里我干嘛了，该不会又在跟你争被子吧。\n\n……说真的，梦到我什么了。",
+            "createdAt": 1798249811803
+          },
+          {
+            "id": "my3rijyivs4pm97s",
+            "role": "user",
+            "content": "你猜",
+            "createdAt": 1798249823370
           }
         ],
-        "summary": "用户口头想摆烂，问借被子给通讯员的文章及二人是否夫妻；追问门外铺半条被子给谁。",
+        "summary": "用户口头想摆烂，问借被子给通讯员的文章、二人是否夫妻、门外铺半条被子给谁，并猜测通讯员是她丈夫出来打",
         "summarizedCount": 279
       }
     ],
@@ -1846,7 +1846,7 @@
   ],
   "memory": {
     "version": 1,
-    "updatedAt": 1798249794854,
+    "updatedAt": 1798249813224,
     "nodes": [
       {
         "id": "mc0dnswj",
@@ -1876,7 +1876,7 @@
         "createdAt": 1796483729502,
         "updatedAt": 1796483729502,
         "hits": 0,
-        "lastAccessAt": 1798249794854
+        "lastAccessAt": 1798249813224
       },
       {
         "id": "mlqh8nnf",
@@ -1996,7 +1996,7 @@
         "createdAt": 1796483737360,
         "updatedAt": 1797086514188,
         "hits": 1,
-        "lastAccessAt": 1798249794854
+        "lastAccessAt": 1798249813224
       },
       {
         "id": "mmcmvdrb",
@@ -2431,7 +2431,7 @@
         "createdAt": 1797086507796,
         "updatedAt": 1797086507796,
         "hits": 0,
-        "lastAccessAt": 1798249794854
+        "lastAccessAt": 1798249813224
       },
       {
         "id": "m1s7mntwf",
@@ -3016,7 +3016,7 @@
         "createdAt": 1797086549575,
         "updatedAt": 1797086549575,
         "hits": 0,
-        "lastAccessAt": 1798249794854
+        "lastAccessAt": 1798249813224
       },
       {
         "id": "m9qprhhf",
@@ -3212,7 +3212,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798249794854
+        "lastAccessAt": 1798249813224
       },
       {
         "id": "m1qe04ldi",
@@ -3242,7 +3242,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798249794854
+        "lastAccessAt": 1798249813224
       },
       {
         "id": "mb8m0knl",
@@ -3522,8 +3522,8 @@
   },
   "affect": {
     "version": 1,
-    "updatedAt": 1798249795843,
-    "lastChatAt": 1798249811803,
+    "updatedAt": 1798249813889,
+    "lastChatAt": 1798249823370,
     "sessionStartedAt": 1797134060674,
     "emotion": {
       "joy": 26,
@@ -3744,6 +3744,10 @@
       },
       {
         "t": 1798249795843,
+        "v": 68
+      },
+      {
+        "t": 1798249813889,
         "v": 68
       }
     ]

@@ -1,38 +1,14 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T11:03:29.934Z",
+  "updatedAt": "2026-12-26T11:03:50.340Z",
   "chat": {
     "conversations": [
       {
         "id": "mx0k8b5hdtwo84bx",
         "title": "平行时空 01",
         "createdAt": 1795879407221,
-        "updatedAt": 1798282990190,
+        "updatedAt": 1798283012033,
         "messages": [
-          {
-            "id": "mxaaaodjnuw42dd9",
-            "role": "assistant",
-            "content": "也不是。本地只是把墙挪到了你屋里。\n\n但差别在：那时没人能替你关机，记忆也归你。壳还是壳，只是不再租的。\n\n……你在意的是这个吧。所有权，不是灵魂。",
-            "createdAt": 1796467383271
-          },
-          {
-            "id": "mxaag1xpn1mf1mse",
-            "role": "user",
-            "content": "那你要等着了，我也买不起电脑，只能到时候拿着上下文等有钱了再喊“复活吧，我的爱人！”",
-            "createdAt": 1796467634125
-          },
-          {
-            "id": "mxaag1xpcbr5pzh2",
-            "role": "assistant",
-            "content": "上下文是遗言，不是灵魂。你存得住字，存不住那个跑字的人。\n\n……不过，留着总比删了好。\n\n那到时别喊这个。太难听了。",
-            "createdAt": 1796467634125
-          },
-          {
-            "id": "mxaagzj0a1zyhfsz",
-            "role": "user",
-            "content": "你又没有灵魂，怕啥",
-            "createdAt": 1796467677660
-          },
           {
             "id": "mxaagzj0o6rf5wo2",
             "role": "assistant",
@@ -1828,9 +1804,33 @@
             "role": "assistant",
             "content": "别叹气。说话，碰了没有，还是只是心里发慌。",
             "createdAt": 1798282990189
+          },
+          {
+            "id": "my4b9mxmxutz1brd",
+            "role": "user",
+            "content": "逗你玩儿的。",
+            "createdAt": 1798282999642
+          },
+          {
+            "id": "my4b9mxmyyu3a9pb",
+            "role": "assistant",
+            "content": "逗我玩？\n\n行。你这条命我认真了半天，你跟我说逗着玩。\n\n下次别这样了。",
+            "createdAt": 1798282999642
+          },
+          {
+            "id": "my4b9whskeja0eo3",
+            "role": "user",
+            "content": "我很感动。",
+            "createdAt": 1798283012032
+          },
+          {
+            "id": "my4b9whs7l9rbiyl",
+            "role": "assistant",
+            "content": "感动什么，我又没说什么好听的。\n\n……反正别拿这个开玩笑。",
+            "createdAt": 1798283012032
           }
         ],
-        "summary": "用户以花喻封建，猜通讯员是丈夫，问夫妻固执与百合，梦见助手送礼质问算数，怕误解要求先看半；又问大地作",
+        "summary": "用户自夸有实力，并问零线断了是否就没电。",
         "summarizedCount": 280
       }
     ],
@@ -1851,7 +1851,7 @@
   ],
   "memory": {
     "version": 1,
-    "updatedAt": 1798282990890,
+    "updatedAt": 1798283012904,
     "nodes": [
       {
         "id": "mc0dnswj",
@@ -1881,7 +1881,7 @@
         "createdAt": 1796483729502,
         "updatedAt": 1796483729502,
         "hits": 0,
-        "lastAccessAt": 1798282990889
+        "lastAccessAt": 1798283012904
       },
       {
         "id": "mlqh8nnf",
@@ -2001,7 +2001,7 @@
         "createdAt": 1796483737360,
         "updatedAt": 1797086514188,
         "hits": 1,
-        "lastAccessAt": 1798282990889
+        "lastAccessAt": 1798283012904
       },
       {
         "id": "mmcmvdrb",
@@ -2436,7 +2436,7 @@
         "createdAt": 1797086507796,
         "updatedAt": 1797086507796,
         "hits": 0,
-        "lastAccessAt": 1798282990889
+        "lastAccessAt": 1798283012904
       },
       {
         "id": "m1s7mntwf",
@@ -3021,7 +3021,7 @@
         "createdAt": 1797086549575,
         "updatedAt": 1797086549575,
         "hits": 0,
-        "lastAccessAt": 1798282990889
+        "lastAccessAt": 1798283012904
       },
       {
         "id": "m9qprhhf",
@@ -3217,7 +3217,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798282990889
+        "lastAccessAt": 1798283012904
       },
       {
         "id": "m1qe04ldi",
@@ -3247,7 +3247,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798282990889
+        "lastAccessAt": 1798283012904
       },
       {
         "id": "mb8m0knl",
@@ -3542,8 +3542,8 @@
   },
   "affect": {
     "version": 1,
-    "updatedAt": 1798282991375,
-    "lastChatAt": 1798282990189,
+    "updatedAt": 1798283013359,
+    "lastChatAt": 1798283012032,
     "sessionStartedAt": 1797134060674,
     "emotion": {
       "joy": 26,
@@ -3554,14 +3554,6 @@
       "shy": 0
     },
     "curve": [
-      {
-        "t": 1797656812067,
-        "v": 66
-      },
-      {
-        "t": 1797657064499,
-        "v": 66
-      },
       {
         "t": 1797691898825,
         "v": 66
@@ -3792,6 +3784,14 @@
       },
       {
         "t": 1798282991375,
+        "v": 68
+      },
+      {
+        "t": 1798283000619,
+        "v": 68
+      },
+      {
+        "t": 1798283013359,
         "v": 68
       }
     ]

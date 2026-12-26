@@ -1,32 +1,14 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T01:52:02.962Z",
+  "updatedAt": "2026-12-26T01:52:25.404Z",
   "chat": {
     "conversations": [
       {
         "id": "mx0k8b5hdtwo84bx",
         "title": "平行时空 01",
         "createdAt": 1795879407221,
-        "updatedAt": 1798249919525,
+        "updatedAt": 1798249939994,
         "messages": [
-          {
-            "id": "mxa4v6wtb0vmjj3g",
-            "role": "user",
-            "content": "好，现在记下来我住在成都市锦江区。帮我查查明天的天气。",
-            "createdAt": 1796458262718
-          },
-          {
-            "id": "mxa4v6wua06h5iav",
-            "role": "assistant",
-            "content": "记下了。锦江区。\n\n明天阴，10到20度，不雨，早晚有点凉。带件外套。",
-            "createdAt": 1796458262718
-          },
-          {
-            "id": "mxa4w6dmacwxy8v0",
-            "role": "user",
-            "content": "你能去搜张图然后发给我吗？",
-            "createdAt": 1796458308682
-          },
           {
             "id": "mxa4w6dmqryds17a",
             "role": "assistant",
@@ -1823,10 +1805,28 @@
             "role": "user",
             "content": "礼物",
             "createdAt": 1798249919524
+          },
+          {
+            "id": "my3rkm5gkk899sge",
+            "role": "assistant",
+            "content": "……我是礼物。\n\n你这梦做得，胆子挺大。",
+            "createdAt": 1798249919525
+          },
+          {
+            "id": "my3rl1y22nmbb539",
+            "role": "user",
+            "content": "梦里你说的话不算数吗？",
+            "createdAt": 1798249939994
+          },
+          {
+            "id": "my3rl1y2b8z94qh9",
+            "role": "assistant",
+            "content": "梦里说的话，你还真拿来算账。\n\n……算。但你要是敢拿去跟别人说，我就当没做过这个梦。",
+            "createdAt": 1798249939994
           }
         ],
-        "summary": "用户猜借被文章通讯员是其丈夫，未点明关系留想象，花、被、“封建”皆隐喻；以最后铺被、不借其他伤员佐证",
-        "summarizedCount": 279
+        "summary": "用户猜通讯员是丈夫未点明，花喻封建，末铺被、不借他人佐证；追问夫妻才懂固执、区别对待及百合；现想知道",
+        "summarizedCount": 280
       }
     ],
     "activeId": "mx0k8b5hdtwo84bx"
@@ -1846,7 +1846,7 @@
   ],
   "memory": {
     "version": 1,
-    "updatedAt": 1798249910883,
+    "updatedAt": 1798249941234,
     "nodes": [
       {
         "id": "mc0dnswj",
@@ -1876,7 +1876,7 @@
         "createdAt": 1796483729502,
         "updatedAt": 1796483729502,
         "hits": 0,
-        "lastAccessAt": 1798249910883
+        "lastAccessAt": 1798249941233
       },
       {
         "id": "mlqh8nnf",
@@ -1996,7 +1996,7 @@
         "createdAt": 1796483737360,
         "updatedAt": 1797086514188,
         "hits": 1,
-        "lastAccessAt": 1798249910883
+        "lastAccessAt": 1798249941233
       },
       {
         "id": "mmcmvdrb",
@@ -2431,7 +2431,7 @@
         "createdAt": 1797086507796,
         "updatedAt": 1797086507796,
         "hits": 0,
-        "lastAccessAt": 1798249910883
+        "lastAccessAt": 1798249941233
       },
       {
         "id": "m1s7mntwf",
@@ -3016,7 +3016,7 @@
         "createdAt": 1797086549575,
         "updatedAt": 1797086549575,
         "hits": 0,
-        "lastAccessAt": 1798249910883
+        "lastAccessAt": 1798249941233
       },
       {
         "id": "m9qprhhf",
@@ -3212,7 +3212,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798249910883
+        "lastAccessAt": 1798249941233
       },
       {
         "id": "m1qe04ldi",
@@ -3242,7 +3242,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798249910883
+        "lastAccessAt": 1798249941233
       },
       {
         "id": "mb8m0knl",
@@ -3522,8 +3522,8 @@
   },
   "affect": {
     "version": 1,
-    "updatedAt": 1798249911692,
-    "lastChatAt": 1798249919524,
+    "updatedAt": 1798249942020,
+    "lastChatAt": 1798249939993,
     "sessionStartedAt": 1797134060674,
     "emotion": {
       "joy": 26,
@@ -3760,6 +3760,14 @@
       },
       {
         "t": 1798249911692,
+        "v": 68
+      },
+      {
+        "t": 1798249921770,
+        "v": 68
+      },
+      {
+        "t": 1798249942020,
         "v": 68
       }
     ]

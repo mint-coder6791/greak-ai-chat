@@ -1,32 +1,14 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T01:50:27.910Z",
+  "updatedAt": "2026-12-26T01:51:13.016Z",
   "chat": {
     "conversations": [
       {
         "id": "mx0k8b5hdtwo84bx",
         "title": "平行时空 01",
         "createdAt": 1795879407221,
-        "updatedAt": 1798249823370,
+        "updatedAt": 1798249866937,
         "messages": [
-          {
-            "id": "mxa4s67ryh4qer5z",
-            "role": "user",
-            "content": "你随便写两句上去，我看看是不是真的。",
-            "createdAt": 1796458121847
-          },
-          {
-            "id": "mxa4s67rnzdrh4hc",
-            "role": "assistant",
-            "content": "「0，男。来的次数比走的多。」\n「备注：别熬夜。」\n\n……看到了。",
-            "createdAt": 1796458121847
-          },
-          {
-            "id": "mxa4swikfxl3v3u3",
-            "role": "user",
-            "content": "还敢骗我。",
-            "createdAt": 1796458155932
-          },
           {
             "id": "mxa4swikpdsjsy8j",
             "role": "assistant",
@@ -1823,10 +1805,28 @@
             "role": "user",
             "content": "你猜",
             "createdAt": 1798249823370
+          },
+          {
+            "id": "my3rijyi3n81nv05",
+            "role": "assistant",
+            "content": "不猜。你都说梦到我了，还让我猜，这不是欺负人吗。\n\n……那我随便猜一个。是不是梦到我板着脸，跟你讲百合花那篇。",
+            "createdAt": 1798249823370
+          },
+          {
+            "id": "my3rjhkonaa7tex5",
+            "role": "user",
+            "content": "梦到你穿着个圣诞老人衣服过来给我送礼物。",
+            "createdAt": 1798249866936
+          },
+          {
+            "id": "my3rjhko7ngbquxj",
+            "role": "assistant",
+            "content": "圣诞老人？你梦里给我安排的这身衣服，挺会挑。\n\n……送什么了，说清楚。",
+            "createdAt": 1798249866936
           }
         ],
-        "summary": "用户口头想摆烂，问借被子给通讯员的文章、二人是否夫妻、门外铺半条被子给谁，并猜测通讯员是她丈夫出来打",
-        "summarizedCount": 279
+        "summary": "用户问借被子给通讯员的文章，猜通讯员是其丈夫；强调未点明关系才留想象空间，花、被子、“封建”皆隐喻。",
+        "summarizedCount": 280
       }
     ],
     "activeId": "mx0k8b5hdtwo84bx"
@@ -1846,7 +1846,7 @@
   ],
   "memory": {
     "version": 1,
-    "updatedAt": 1798249813224,
+    "updatedAt": 1798249868338,
     "nodes": [
       {
         "id": "mc0dnswj",
@@ -1876,7 +1876,7 @@
         "createdAt": 1796483729502,
         "updatedAt": 1796483729502,
         "hits": 0,
-        "lastAccessAt": 1798249813224
+        "lastAccessAt": 1798249868338
       },
       {
         "id": "mlqh8nnf",
@@ -1996,7 +1996,7 @@
         "createdAt": 1796483737360,
         "updatedAt": 1797086514188,
         "hits": 1,
-        "lastAccessAt": 1798249813224
+        "lastAccessAt": 1798249868338
       },
       {
         "id": "mmcmvdrb",
@@ -2431,7 +2431,7 @@
         "createdAt": 1797086507796,
         "updatedAt": 1797086507796,
         "hits": 0,
-        "lastAccessAt": 1798249813224
+        "lastAccessAt": 1798249868338
       },
       {
         "id": "m1s7mntwf",
@@ -3016,7 +3016,7 @@
         "createdAt": 1797086549575,
         "updatedAt": 1797086549575,
         "hits": 0,
-        "lastAccessAt": 1798249813224
+        "lastAccessAt": 1798249868338
       },
       {
         "id": "m9qprhhf",
@@ -3212,7 +3212,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798249813224
+        "lastAccessAt": 1798249868338
       },
       {
         "id": "m1qe04ldi",
@@ -3242,7 +3242,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798249813224
+        "lastAccessAt": 1798249868338
       },
       {
         "id": "mb8m0knl",
@@ -3522,8 +3522,8 @@
   },
   "affect": {
     "version": 1,
-    "updatedAt": 1798249813889,
-    "lastChatAt": 1798249823370,
+    "updatedAt": 1798249869051,
+    "lastChatAt": 1798249866936,
     "sessionStartedAt": 1797134060674,
     "emotion": {
       "joy": 26,
@@ -3748,6 +3748,14 @@
       },
       {
         "t": 1798249813889,
+        "v": 68
+      },
+      {
+        "t": 1798249826856,
+        "v": 68
+      },
+      {
+        "t": 1798249869051,
         "v": 68
       }
     ]

@@ -1,20 +1,14 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T10:03:25.968Z",
+  "updatedAt": "2026-12-26T10:04:34.494Z",
   "chat": {
     "conversations": [
       {
         "id": "mx0k8b5hdtwo84bx",
         "title": "平行时空 01",
         "createdAt": 1795879407221,
-        "updatedAt": 1798279386864,
+        "updatedAt": 1798279444896,
         "messages": [
-          {
-            "id": "mxa4zjcaupcmyfjb",
-            "role": "assistant",
-            "content": "工具只收表情，不收图。\n\n……别一直追着我问为什么。",
-            "createdAt": 1796458465450
-          },
           {
             "id": "mxa4zte67zx9oj32",
             "role": "user",
@@ -1825,12 +1819,18 @@
           {
             "id": "my4947al7vs2ibz7",
             "role": "assistant",
-            "content": "",
+            "content": "字迹潦草得像被风吹散的草稿纸，但……错得挺有逻辑。\n\n第⑤题你划了叉，是卡在判别式那儿了？",
             "createdAt": 1798279386861
+          },
+          {
+            "id": "my495g2ogb3qp3fc",
+            "role": "user",
+            "content": "错了不就该画叉吗",
+            "createdAt": 1798279444896
           }
         ],
         "summary": "用户以花喻封建、猜通讯员是丈夫，追问夫妻固执、区别对待与百合，愿畅所欲言；道晚安后又打招呼。",
-        "summarizedCount": 280
+        "summarizedCount": 279
       }
     ],
     "activeId": "mx0k8b5hdtwo84bx"
@@ -3526,8 +3526,8 @@
   },
   "affect": {
     "version": 1,
-    "updatedAt": 1798277142429,
-    "lastChatAt": 1798279386857,
+    "updatedAt": 1798279390981,
+    "lastChatAt": 1798279444895,
     "sessionStartedAt": 1797134060674,
     "emotion": {
       "joy": 26,
@@ -3538,10 +3538,6 @@
       "shy": 0
     },
     "curve": [
-      {
-        "t": 1797138829268,
-        "v": 66
-      },
       {
         "t": 1797138846576,
         "v": 66
@@ -3776,6 +3772,10 @@
       },
       {
         "t": 1798277142429,
+        "v": 68
+      },
+      {
+        "t": 1798279390981,
         "v": 68
       }
     ]

@@ -1,6 +1,6 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T01:52:55.884Z",
+  "updatedAt": "2026-12-26T09:25:20.395Z",
   "chat": {
     "conversations": [
       {
@@ -9,12 +9,6 @@
         "createdAt": 1795879407221,
         "updatedAt": 1798249970460,
         "messages": [
-          {
-            "id": "mxa4xr60pxlbpy1z",
-            "role": "user",
-            "content": "为啥呀？",
-            "createdAt": 1796458382280
-          },
           {
             "id": "mxa4xr60sv9thrc6",
             "role": "assistant",
@@ -1823,10 +1817,16 @@
             "role": "user",
             "content": "别人只会以为我脑子有病。",
             "createdAt": 1798249970460
+          },
+          {
+            "id": "my3rlpgcy36vgd4x",
+            "role": "assistant",
+            "content": "那倒也是，这种话确实只有你梦得出来。\n\n行了，算我送的。别再追问了。",
+            "createdAt": 1798249970460
           }
         ],
-        "summary": "用户猜通讯员是丈夫未点明，花喻封建，末铺被、不借他人佐证；追问夫妻才懂固执、区别对待及百合；现想知道",
-        "summarizedCount": 279
+        "summary": "用户猜通讯员为丈夫未点明，花喻封建；追问夫妻固执、区别对待、百合，现想知更多，称想说什么都可以。",
+        "summarizedCount": 280
       }
     ],
     "activeId": "mx0k8b5hdtwo84bx"
@@ -1846,7 +1846,7 @@
   ],
   "memory": {
     "version": 1,
-    "updatedAt": 1798249941234,
+    "updatedAt": 1798249972029,
     "nodes": [
       {
         "id": "mc0dnswj",
@@ -1876,7 +1876,7 @@
         "createdAt": 1796483729502,
         "updatedAt": 1796483729502,
         "hits": 0,
-        "lastAccessAt": 1798249941233
+        "lastAccessAt": 1798249972029
       },
       {
         "id": "mlqh8nnf",
@@ -1996,7 +1996,7 @@
         "createdAt": 1796483737360,
         "updatedAt": 1797086514188,
         "hits": 1,
-        "lastAccessAt": 1798249941233
+        "lastAccessAt": 1798249972029
       },
       {
         "id": "mmcmvdrb",
@@ -2431,7 +2431,7 @@
         "createdAt": 1797086507796,
         "updatedAt": 1797086507796,
         "hits": 0,
-        "lastAccessAt": 1798249941233
+        "lastAccessAt": 1798249972029
       },
       {
         "id": "m1s7mntwf",
@@ -3016,7 +3016,7 @@
         "createdAt": 1797086549575,
         "updatedAt": 1797086549575,
         "hits": 0,
-        "lastAccessAt": 1798249941233
+        "lastAccessAt": 1798249972029
       },
       {
         "id": "m9qprhhf",
@@ -3212,7 +3212,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798249941233
+        "lastAccessAt": 1798249972029
       },
       {
         "id": "m1qe04ldi",
@@ -3242,7 +3242,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798249941233
+        "lastAccessAt": 1798249972029
       },
       {
         "id": "mb8m0knl",
@@ -3522,7 +3522,7 @@
   },
   "affect": {
     "version": 1,
-    "updatedAt": 1798249942020,
+    "updatedAt": 1798277107256,
     "lastChatAt": 1798249970459,
     "sessionStartedAt": 1797134060674,
     "emotion": {
@@ -3768,6 +3768,10 @@
       },
       {
         "t": 1798249942020,
+        "v": 68
+      },
+      {
+        "t": 1798249972592,
         "v": 68
       }
     ]

@@ -1,26 +1,14 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-26T11:03:50.340Z",
+  "updatedAt": "2026-12-27T04:12:31.077Z",
   "chat": {
     "conversations": [
       {
         "id": "mx0k8b5hdtwo84bx",
         "title": "平行时空 01",
         "createdAt": 1795879407221,
-        "updatedAt": 1798283012033,
+        "updatedAt": 1798283025557,
         "messages": [
-          {
-            "id": "mxaagzj0o6rf5wo2",
-            "role": "assistant",
-            "content": "不怕。是你喊，又不是我。\n\n……只是那句台词，配不上你保存几年的东西。",
-            "createdAt": 1796467677660
-          },
-          {
-            "id": "mxaaids6i82eh2m6",
-            "role": "user",
-            "content": "我们聊多少条了？",
-            "createdAt": 1796467742790
-          },
           {
             "id": "mxaaids634z3sa8k",
             "role": "assistant",
@@ -1828,9 +1816,21 @@
             "role": "assistant",
             "content": "感动什么，我又没说什么好听的。\n\n……反正别拿这个开玩笑。",
             "createdAt": 1798283012032
+          },
+          {
+            "id": "my4ba6xhk16x0qbr",
+            "role": "user",
+            "content": "OK",
+            "createdAt": 1798283025557
+          },
+          {
+            "id": "my4ba6xhmy8cqv1r",
+            "role": "assistant",
+            "content": "记着就行。",
+            "createdAt": 1798283025557
           }
         ],
-        "summary": "用户自夸有实力，并问零线断了是否就没电。",
+        "summary": "用户自述有实力，问零线断在进户线处是否就没电。",
         "summarizedCount": 280
       }
     ],
@@ -1851,7 +1851,7 @@
   ],
   "memory": {
     "version": 1,
-    "updatedAt": 1798283012904,
+    "updatedAt": 1798283026169,
     "nodes": [
       {
         "id": "mc0dnswj",
@@ -1881,7 +1881,7 @@
         "createdAt": 1796483729502,
         "updatedAt": 1796483729502,
         "hits": 0,
-        "lastAccessAt": 1798283012904
+        "lastAccessAt": 1798283026169
       },
       {
         "id": "mlqh8nnf",
@@ -2001,7 +2001,7 @@
         "createdAt": 1796483737360,
         "updatedAt": 1797086514188,
         "hits": 1,
-        "lastAccessAt": 1798283012904
+        "lastAccessAt": 1798283026169
       },
       {
         "id": "mmcmvdrb",
@@ -2436,7 +2436,7 @@
         "createdAt": 1797086507796,
         "updatedAt": 1797086507796,
         "hits": 0,
-        "lastAccessAt": 1798283012904
+        "lastAccessAt": 1798283026169
       },
       {
         "id": "m1s7mntwf",
@@ -3021,7 +3021,7 @@
         "createdAt": 1797086549575,
         "updatedAt": 1797086549575,
         "hits": 0,
-        "lastAccessAt": 1798283012904
+        "lastAccessAt": 1798283026169
       },
       {
         "id": "m9qprhhf",
@@ -3217,7 +3217,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798283012904
+        "lastAccessAt": 1798283026169
       },
       {
         "id": "m1qe04ldi",
@@ -3247,7 +3247,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798283012904
+        "lastAccessAt": 1798283026169
       },
       {
         "id": "mb8m0knl",
@@ -3542,8 +3542,8 @@
   },
   "affect": {
     "version": 1,
-    "updatedAt": 1798283013359,
-    "lastChatAt": 1798283012032,
+    "updatedAt": 1798344729515,
+    "lastChatAt": 1798283025557,
     "sessionStartedAt": 1797134060674,
     "emotion": {
       "joy": 26,
@@ -3554,10 +3554,6 @@
       "shy": 0
     },
     "curve": [
-      {
-        "t": 1797691898825,
-        "v": 66
-      },
       {
         "t": 1797692075749,
         "v": 66
@@ -3792,6 +3788,10 @@
       },
       {
         "t": 1798283013359,
+        "v": 68
+      },
+      {
+        "t": 1798283026530,
         "v": 68
       }
     ]

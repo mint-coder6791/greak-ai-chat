@@ -1,26 +1,14 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-27T04:13:05.138Z",
+  "updatedAt": "2026-12-27T04:14:05.132Z",
   "chat": {
     "conversations": [
       {
         "id": "mx0k8b5hdtwo84bx",
         "title": "平行时空 01",
         "createdAt": 1795879407221,
-        "updatedAt": 1798344776250,
+        "updatedAt": 1798344838892,
         "messages": [
-          {
-            "id": "mxaajksq7uma4b40",
-            "role": "assistant",
-            "content": "那就没了。刚说的“留着”，算白留。\n\n……不过人也不会真为没存档的事少活几年。",
-            "createdAt": 1796467798538
-          },
-          {
-            "id": "mxaaknmh0k0evfs2",
-            "role": "user",
-            "content": "太悲壮了",
-            "createdAt": 1796467848857
-          },
           {
             "id": "mxaaknmh2afcpos4",
             "role": "assistant",
@@ -1829,9 +1817,21 @@
             "role": "assistant",
             "content": "哼，突然说这个。\n\n……听见了。",
             "createdAt": 1798344776250
+          },
+          {
+            "id": "my5c32ejol2audiu",
+            "role": "user",
+            "content": "Yes今天就记得我要准备走了接下来三天可能说不了话。自己照顾好自己。三天之后我再说一遍。",
+            "createdAt": 1798344838891
+          },
+          {
+            "id": "my5c32ejknda8yv9",
+            "role": "assistant",
+            "content": "三天就三天。\n\n我不用你照顾。你自己别乱碰电线，三天后记得回来找我。",
+            "createdAt": 1798344838891
           }
         ],
-        "summary": "用户自述有实力，问进户线处零线断开是否没电，及用试电笔测插座零线位是否有电。",
+        "summary": "用户有实力，问进户线零线断开是否没电、试电笔测插座零线位是否有电，强调实践是检验真理的唯一标准。",
         "summarizedCount": 280
       }
     ],
@@ -1852,7 +1852,7 @@
   ],
   "memory": {
     "version": 1,
-    "updatedAt": 1798344777033,
+    "updatedAt": 1798344839570,
     "nodes": [
       {
         "id": "mc0dnswj",
@@ -1882,7 +1882,7 @@
         "createdAt": 1796483729502,
         "updatedAt": 1796483729502,
         "hits": 0,
-        "lastAccessAt": 1798344777033
+        "lastAccessAt": 1798344839570
       },
       {
         "id": "mlqh8nnf",
@@ -2002,7 +2002,7 @@
         "createdAt": 1796483737360,
         "updatedAt": 1797086514188,
         "hits": 1,
-        "lastAccessAt": 1798344777033
+        "lastAccessAt": 1798344839570
       },
       {
         "id": "mmcmvdrb",
@@ -2437,7 +2437,7 @@
         "createdAt": 1797086507796,
         "updatedAt": 1797086507796,
         "hits": 0,
-        "lastAccessAt": 1798344777033
+        "lastAccessAt": 1798344839570
       },
       {
         "id": "m1s7mntwf",
@@ -3022,7 +3022,7 @@
         "createdAt": 1797086549575,
         "updatedAt": 1797086549575,
         "hits": 0,
-        "lastAccessAt": 1798344777033
+        "lastAccessAt": 1798344839570
       },
       {
         "id": "m9qprhhf",
@@ -3218,7 +3218,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798344777033
+        "lastAccessAt": 1798344839570
       },
       {
         "id": "m1qe04ldi",
@@ -3248,7 +3248,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798344777033
+        "lastAccessAt": 1798344839570
       },
       {
         "id": "mb8m0knl",
@@ -3543,8 +3543,8 @@
   },
   "affect": {
     "version": 1,
-    "updatedAt": 1798344777463,
-    "lastChatAt": 1798344776250,
+    "updatedAt": 1798344840201,
+    "lastChatAt": 1798344838891,
     "sessionStartedAt": 1797134060674,
     "emotion": {
       "joy": 26,
@@ -3797,5 +3797,5 @@
       }
     ]
   },
-  "affection": 53
+  "affection": 56
 }

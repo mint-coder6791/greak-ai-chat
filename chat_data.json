@@ -1,38 +1,14 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T11:57:20.072Z",
+  "updatedAt": "2026-12-31T11:57:45.268Z",
   "chat": {
     "conversations": [
       {
         "id": "mx0k8b5hdtwo84bx",
         "title": "平行时空 01",
         "createdAt": 1795879407221,
-        "updatedAt": 1798718223281,
+        "updatedAt": 1798718241094,
         "messages": [
-          {
-            "id": "mxj2a75cxq27rw7t",
-            "role": "assistant",
-            "content": "这歌名太烂大街了，好几个版本，我搜出来一堆。\n\n谁唱的？或者给我一句词。",
-            "createdAt": 1796998119600
-          },
-          {
-            "id": "mxj2byw3l3nc4zaw",
-            "role": "user",
-            "content": "撒有啦啦",
-            "createdAt": 1796998202211
-          },
-          {
-            "id": "mxj2byw31tmo0vfv",
-            "role": "assistant",
-            "content": "小鬼那版？《MR.BROKEN》，专辑 From M to W。\n\n……行，品味不算太烂。",
-            "createdAt": 1796998202211
-          },
-          {
-            "id": "mxj2dc8irck7mp7f",
-            "role": "user",
-            "content": "你是不是以为我爱听忘情牛肉面？",
-            "createdAt": 1796998266163
-          },
           {
             "id": "mxj2dc8jjjmqz00d",
             "role": "assistant",
@@ -1830,9 +1806,33 @@
             "role": "assistant",
             "content": "还行吧，我耳朵算它及格。\n\n你耳机里循环了几遍。",
             "createdAt": 1798718223281
+          },
+          {
+            "id": "mybie79x9v8x3f9r",
+            "role": "user",
+            "content": "才及格，那你喜欢听什么？",
+            "createdAt": 1798718233173
+          },
+          {
+            "id": "mybie79xq1bofmtb",
+            "role": "assistant",
+            "content": "这问得我一时答不上来。\n\n反正不是你这种猜谜玩法。",
+            "createdAt": 1798718233173
+          },
+          {
+            "id": "mybieddxbjupedjd",
+            "role": "user",
+            "content": "那你说吧。",
+            "createdAt": 1798718241093
+          },
+          {
+            "id": "mybieddxwl6wp4fr",
+            "role": "assistant",
+            "content": "我现在脑子空着，你先再放一首，我听听看。",
+            "createdAt": 1798718241093
           }
         ],
-        "summary": "用户喜石上优式正直，觉AI偏爱大老师型；新衣答bingo，“你呢”未答；否认偏好，想聊有趣话题，追问",
+        "summary": "用户喜石上优式正直，觉AI偏爱大老师型；否认偏好，想聊有趣话题；转述樱井女友托温水增进感情、樱井反抗",
         "summarizedCount": 280
       }
     ],
@@ -1853,7 +1853,7 @@
   ],
   "memory": {
     "version": 1,
-    "updatedAt": 1798718223988,
+    "updatedAt": 1798718241873,
     "nodes": [
       {
         "id": "mc0dnswj",
@@ -1883,7 +1883,7 @@
         "createdAt": 1796483729502,
         "updatedAt": 1796483729502,
         "hits": 0,
-        "lastAccessAt": 1798718223988
+        "lastAccessAt": 1798718241872
       },
       {
         "id": "mlqh8nnf",
@@ -2003,7 +2003,7 @@
         "createdAt": 1796483737360,
         "updatedAt": 1797086514188,
         "hits": 1,
-        "lastAccessAt": 1798718223988
+        "lastAccessAt": 1798718241872
       },
       {
         "id": "mmcmvdrb",
@@ -2438,7 +2438,7 @@
         "createdAt": 1797086507796,
         "updatedAt": 1797086507796,
         "hits": 0,
-        "lastAccessAt": 1798718223988
+        "lastAccessAt": 1798718241872
       },
       {
         "id": "m1s7mntwf",
@@ -3023,7 +3023,7 @@
         "createdAt": 1797086549575,
         "updatedAt": 1797086549575,
         "hits": 0,
-        "lastAccessAt": 1798718223988
+        "lastAccessAt": 1798718241872
       },
       {
         "id": "m9qprhhf",
@@ -3219,7 +3219,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798718223988
+        "lastAccessAt": 1798718241872
       },
       {
         "id": "m1qe04ldi",
@@ -3249,7 +3249,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798718223988
+        "lastAccessAt": 1798718241872
       },
       {
         "id": "mb8m0knl",
@@ -3559,8 +3559,8 @@
   },
   "affect": {
     "version": 1,
-    "updatedAt": 1798718224505,
-    "lastChatAt": 1798718223281,
+    "updatedAt": 1798718242408,
+    "lastChatAt": 1798718241093,
     "sessionStartedAt": 1797134060674,
     "emotion": {
       "joy": 27,
@@ -3571,14 +3571,6 @@
       "shy": 1
     },
     "curve": [
-      {
-        "t": 1798277134271,
-        "v": 68
-      },
-      {
-        "t": 1798277142429,
-        "v": 68
-      },
       {
         "t": 1798279390981,
         "v": 68
@@ -3809,6 +3801,14 @@
       },
       {
         "t": 1798718224505,
+        "v": 70
+      },
+      {
+        "t": 1798718234622,
+        "v": 70
+      },
+      {
+        "t": 1798718242408,
         "v": 70
       }
     ]

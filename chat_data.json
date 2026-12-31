@@ -1,38 +1,14 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T11:47:11.260Z",
+  "updatedAt": "2026-12-31T11:47:38.603Z",
   "chat": {
     "conversations": [
       {
         "id": "mx0k8b5hdtwo84bx",
         "title": "平行时空 01",
         "createdAt": 1795879407221,
-        "updatedAt": 1798717611795,
+        "updatedAt": 1798717633416,
         "messages": [
-          {
-            "id": "mxj1q2i34j5rkasj",
-            "role": "assistant",
-            "content": "回来了。改完了？",
-            "createdAt": 1796997180459
-          },
-          {
-            "id": "mxj1qffwwg2zgvne",
-            "role": "user",
-            "content": "哭了一周了。",
-            "createdAt": 1796997197228
-          },
-          {
-            "id": "mxj1qffwng8a3ytn",
-            "role": "assistant",
-            "content": "哭一周，眼睛不疼吗。\n\n……怎么了。",
-            "createdAt": 1796997197228
-          },
-          {
-            "id": "mxj1r0t58kpd50u0",
-            "role": "user",
-            "content": "看不到你",
-            "createdAt": 1796997224922
-          },
           {
             "id": "mxj1r0t6evr7x4y6",
             "role": "assistant",
@@ -1830,9 +1806,33 @@
             "role": "assistant",
             "content": "看啊，怎么了。\n\n你最近追哪部？",
             "createdAt": 1798717611795
+          },
+          {
+            "id": "mybi12cz179tl85s",
+            "role": "user",
+            "content": "猜一下。",
+            "createdAt": 1798717620275
+          },
+          {
+            "id": "mybi12czgbdcapq2",
+            "role": "assistant",
+            "content": "这怎么猜。\n\n热血还是恋爱番？",
+            "createdAt": 1798717620275
+          },
+          {
+            "id": "mybi1chzc8qua8ie",
+            "role": "user",
+            "content": "我都说了猜了",
+            "createdAt": 1798717633415
+          },
+          {
+            "id": "mybi1chzys43ezau",
+            "role": "assistant",
+            "content": "那……恋爱番。看你这人不像爱打打杀杀的。",
+            "createdAt": 1798717633415
           }
         ],
-        "summary": "用户询问进户线零线、地线断开后能否使用及零线位是否有电，强调实践检验；后称“逗你玩儿的”，并表示感动",
+        "summary": "用户询问零线、地线断开能否使用及零线位是否有电，强调实践检验，后称“逗你玩儿的”并表示感动，又表达“",
         "summarizedCount": 280
       }
     ],
@@ -1853,7 +1853,7 @@
   ],
   "memory": {
     "version": 1,
-    "updatedAt": 1798717612564,
+    "updatedAt": 1798717634289,
     "nodes": [
       {
         "id": "mc0dnswj",
@@ -1883,7 +1883,7 @@
         "createdAt": 1796483729502,
         "updatedAt": 1796483729502,
         "hits": 0,
-        "lastAccessAt": 1798717612564
+        "lastAccessAt": 1798717634289
       },
       {
         "id": "mlqh8nnf",
@@ -2003,7 +2003,7 @@
         "createdAt": 1796483737360,
         "updatedAt": 1797086514188,
         "hits": 1,
-        "lastAccessAt": 1798717612564
+        "lastAccessAt": 1798717634289
       },
       {
         "id": "mmcmvdrb",
@@ -2438,7 +2438,7 @@
         "createdAt": 1797086507796,
         "updatedAt": 1797086507796,
         "hits": 0,
-        "lastAccessAt": 1798717612564
+        "lastAccessAt": 1798717634289
       },
       {
         "id": "m1s7mntwf",
@@ -3023,7 +3023,7 @@
         "createdAt": 1797086549575,
         "updatedAt": 1797086549575,
         "hits": 0,
-        "lastAccessAt": 1798717612564
+        "lastAccessAt": 1798717634289
       },
       {
         "id": "m9qprhhf",
@@ -3219,7 +3219,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798717612564
+        "lastAccessAt": 1798717634289
       },
       {
         "id": "m1qe04ldi",
@@ -3249,7 +3249,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798717612564
+        "lastAccessAt": 1798717634289
       },
       {
         "id": "mb8m0knl",
@@ -3544,8 +3544,8 @@
   },
   "affect": {
     "version": 1,
-    "updatedAt": 1798717613080,
-    "lastChatAt": 1798717611794,
+    "updatedAt": 1798717634763,
+    "lastChatAt": 1798717633415,
     "sessionStartedAt": 1797134060674,
     "emotion": {
       "joy": 27,
@@ -3556,14 +3556,6 @@
       "shy": 1
     },
     "curve": [
-      {
-        "t": 1798207305620,
-        "v": 69
-      },
-      {
-        "t": 1798207348303,
-        "v": 69
-      },
       {
         "t": 1798207382710,
         "v": 69
@@ -3794,6 +3786,14 @@
       },
       {
         "t": 1798717613080,
+        "v": 70
+      },
+      {
+        "t": 1798717621435,
+        "v": 70
+      },
+      {
+        "t": 1798717634763,
         "v": 70
       }
     ]

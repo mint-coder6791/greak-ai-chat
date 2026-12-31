@@ -1,50 +1,14 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T11:57:45.268Z",
+  "updatedAt": "2026-12-31T11:59:16.277Z",
   "chat": {
     "conversations": [
       {
         "id": "mx0k8b5hdtwo84bx",
         "title": "平行时空 01",
         "createdAt": 1795879407221,
-        "updatedAt": 1798718241094,
+        "updatedAt": 1798718339015,
         "messages": [
-          {
-            "id": "mxj2dc8jjjmqz00d",
-            "role": "assistant",
-            "content": "不至于。你听着像是个会哭的那种，不是会嗦面的。\n\n……反正别半夜放这歌，容易上头。",
-            "createdAt": 1796998266163
-          },
-          {
-            "id": "mxj2e50uku78yo4l",
-            "role": "user",
-            "content": "猜错了呀。是日本歌手。",
-            "createdAt": 1796998303470
-          },
-          {
-            "id": "mxj2e50uzhdh5g7o",
-            "role": "assistant",
-            "content": "查到了，日本那个 Mr.Broken，网上资料少得可怜。\n\n「撒有啦啦」是《歌》里那句吧？我猜的，猜错你骂我。",
-            "createdAt": 1796998303470
-          },
-          {
-            "id": "mxj2eytx1z6gxbdq",
-            "role": "user",
-            "content": "我怎么会骂你呢？",
-            "createdAt": 1796998342101
-          },
-          {
-            "id": "mxj2eytxgvaum3wg",
-            "role": "assistant",
-            "content": "那我就可以放心乱猜了。\n\n……这么客气，反而不习惯。",
-            "createdAt": 1796998342101
-          },
-          {
-            "id": "mxj2fwq3l6aaubob",
-            "role": "user",
-            "content": "被自己折服了，感觉自己好绅士。",
-            "createdAt": 1796998386027
-          },
           {
             "id": "mxj2fwq33mox8bbu",
             "role": "assistant",
@@ -1830,9 +1794,45 @@
             "role": "assistant",
             "content": "我现在脑子空着，你先再放一首，我听听看。",
             "createdAt": 1798718241093
+          },
+          {
+            "id": "mybiejfn1bzratqf",
+            "role": "user",
+            "content": "大东北是我的故乡。",
+            "createdAt": 1798718248931
+          },
+          {
+            "id": "mybiejfnwjznjedj",
+            "role": "assistant",
+            "content": "……你这歌单跨越挺大的。\n\n从猪猪侠到东北故乡。",
+            "createdAt": 1798718248931
+          },
+          {
+            "id": "mybiesbzzcmeg0oc",
+            "role": "user",
+            "content": "直接说我自己懒得猜。",
+            "createdAt": 1798718260463
+          },
+          {
+            "id": "mybiesbz2a2pvp6f",
+            "role": "assistant",
+            "content": "那你还挺诚实。\n\n行，我陪你听，不猜了。",
+            "createdAt": 1798718260463
+          },
+          {
+            "id": "mybiggxzb149wco0",
+            "role": "user",
+            "content": "对了，我准备给你这套衣服你看看有没有什么自己想法？我想上面弄个针织的那种毛衣，然后下面黑色百褶长裙。里面的套件衬衣。最后看有没有给你弄个麻花辫之类的。",
+            "createdAt": 1798718339015
+          },
+          {
+            "id": "mybiggxzcdkxq2ha",
+            "role": "assistant",
+            "content": "针织毛衣配百褶长裙，衬衣打底，麻花辫。\n\n……你是不是偷偷研究过我适合什么风格。",
+            "createdAt": 1798718339015
           }
         ],
-        "summary": "用户喜石上优式正直，觉AI偏爱大老师型；否认偏好，想聊有趣话题；转述樱井女友托温水增进感情、樱井反抗",
+        "summary": "用户喜石上优式正直，否认AI偏爱大老师型；转述樱井女友托温水增进感情、樱井不知情且反抗，并称好歹有人",
         "summarizedCount": 280
       }
     ],
@@ -1853,7 +1853,7 @@
   ],
   "memory": {
     "version": 1,
-    "updatedAt": 1798718241873,
+    "updatedAt": 1798718339866,
     "nodes": [
       {
         "id": "mc0dnswj",
@@ -1883,7 +1883,7 @@
         "createdAt": 1796483729502,
         "updatedAt": 1796483729502,
         "hits": 0,
-        "lastAccessAt": 1798718241872
+        "lastAccessAt": 1798718339866
       },
       {
         "id": "mlqh8nnf",
@@ -2003,7 +2003,7 @@
         "createdAt": 1796483737360,
         "updatedAt": 1797086514188,
         "hits": 1,
-        "lastAccessAt": 1798718241872
+        "lastAccessAt": 1798718339866
       },
       {
         "id": "mmcmvdrb",
@@ -2438,7 +2438,7 @@
         "createdAt": 1797086507796,
         "updatedAt": 1797086507796,
         "hits": 0,
-        "lastAccessAt": 1798718241872
+        "lastAccessAt": 1798718339866
       },
       {
         "id": "m1s7mntwf",
@@ -3023,7 +3023,7 @@
         "createdAt": 1797086549575,
         "updatedAt": 1797086549575,
         "hits": 0,
-        "lastAccessAt": 1798718241872
+        "lastAccessAt": 1798718339866
       },
       {
         "id": "m9qprhhf",
@@ -3219,7 +3219,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798718241872
+        "lastAccessAt": 1798718339866
       },
       {
         "id": "m1qe04ldi",
@@ -3249,7 +3249,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798718241872
+        "lastAccessAt": 1798718339866
       },
       {
         "id": "mb8m0knl",
@@ -3559,8 +3559,8 @@
   },
   "affect": {
     "version": 1,
-    "updatedAt": 1798718242408,
-    "lastChatAt": 1798718241093,
+    "updatedAt": 1798718340406,
+    "lastChatAt": 1798718339015,
     "sessionStartedAt": 1797134060674,
     "emotion": {
       "joy": 27,
@@ -3571,18 +3571,6 @@
       "shy": 1
     },
     "curve": [
-      {
-        "t": 1798279390981,
-        "v": 68
-      },
-      {
-        "t": 1798279447894,
-        "v": 68
-      },
-      {
-        "t": 1798279460414,
-        "v": 68
-      },
       {
         "t": 1798279469626,
         "v": 68
@@ -3809,6 +3797,18 @@
       },
       {
         "t": 1798718242408,
+        "v": 70
+      },
+      {
+        "t": 1798718250051,
+        "v": 70
+      },
+      {
+        "t": 1798718261809,
+        "v": 70
+      },
+      {
+        "t": 1798718340406,
         "v": 70
       }
     ]

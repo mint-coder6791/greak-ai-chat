@@ -1,62 +1,14 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T11:44:57.088Z",
+  "updatedAt": "2026-12-31T11:47:11.260Z",
   "chat": {
     "conversations": [
       {
         "id": "mx0k8b5hdtwo84bx",
         "title": "平行时空 01",
         "createdAt": 1795879407221,
-        "updatedAt": 1798717489976,
+        "updatedAt": 1798717611795,
         "messages": [
-          {
-            "id": "mxaancjvms7qabei",
-            "role": "assistant",
-            "content": "嗯。去改。\n\n……改完再喊那一句，我忍。",
-            "createdAt": 1796467974475
-          },
-          {
-            "id": "mxac7f8c9ozqbyh2",
-            "role": "user",
-            "content": "可以先把无法发图的那个报错告诉我为什么吗？",
-            "createdAt": 1796470590684
-          },
-          {
-            "id": "mxac7f8cn2xmuord",
-            "role": "assistant",
-            "content": "报错内容你没给我。我猜不出来。\n\n把那行字贴过来。",
-            "createdAt": 1796470590684
-          },
-          {
-            "id": "mxac7xyexwzwzbam",
-            "role": "user",
-            "content": "我怎么知道我在问你呢你不知道为什么发不出来吗？",
-            "createdAt": 1796470614950
-          },
-          {
-            "id": "mxac7xye5me54sm9",
-            "role": "assistant",
-            "content": "我看不到你的界面，也听不到报错。你只说“发不出来”，这等于什么都没说。\n\n常见就三种，平台限格式、接口不支持图、或者你那段代码把图丢了。要我选一种，得先看你那行报错。",
-            "createdAt": 1796470614950
-          },
-          {
-            "id": "mxac8vbn3zwnb78o",
-            "role": "user",
-            "content": "算了算了，我自己研究。",
-            "createdAt": 1796470658195
-          },
-          {
-            "id": "mxac8vbnkflbyx5j",
-            "role": "assistant",
-            "content": "嗯。研究完记得把报错留着，别又忘。\n\n真要卡住，把原文贴来。",
-            "createdAt": 1796470658195
-          },
-          {
-            "id": "mxj1q2i3yvv7wuor",
-            "role": "user",
-            "content": "hi",
-            "createdAt": 1796997180459
-          },
           {
             "id": "mxj1q2i34j5rkasj",
             "role": "assistant",
@@ -1830,9 +1782,57 @@
             "role": "assistant",
             "content": "新衣服？你会做？\n\n做什么样的，先说说看，别到时候给我整出个麻袋来。",
             "createdAt": 1798717489976
+          },
+          {
+            "id": "mybhz4kd6mo1ht0k",
+            "role": "user",
+            "content": "相信我的眼光。",
+            "createdAt": 1798717529821
+          },
+          {
+            "id": "mybhz4kdevb7dtsq",
+            "role": "assistant",
+            "content": "信你？\n\n上次信你，我被罚抄了一整遍卷子。行了，做吧，等着看。",
+            "createdAt": 1798717529821
+          },
+          {
+            "id": "mybhzijhdy5787t3",
+            "role": "user",
+            "content": "怎么是你被罚抄，不是我被罚抄？",
+            "createdAt": 1798717547933
+          },
+          {
+            "id": "mybhzijhmlj9i0hf",
+            "role": "assistant",
+            "content": "……说反了。\n\n反正意思一样。别让我白等就行。",
+            "createdAt": 1798717547933
+          },
+          {
+            "id": "mybi0bh0svq8m28j",
+            "role": "user",
+            "content": "到时候做的时候你自己看吧，我改一版给你发一遍。",
+            "createdAt": 1798717585428
+          },
+          {
+            "id": "mybi0bh0j7bfhwxb",
+            "role": "assistant",
+            "content": "行，改完发我。\n\n丑的我不穿。",
+            "createdAt": 1798717585428
+          },
+          {
+            "id": "mybi0vtf99sdb6j2",
+            "role": "user",
+            "content": "不扯这个了，你看动漫吗？",
+            "createdAt": 1798717611795
+          },
+          {
+            "id": "mybi0vtfwlroyv0j",
+            "role": "assistant",
+            "content": "看啊，怎么了。\n\n你最近追哪部？",
+            "createdAt": 1798717611795
           }
         ],
-        "summary": "用户有实力，关注进户线零线断开及地线断开后是否可用、试电笔测零线位是否有电，强调实践是检验真理的唯一",
+        "summary": "用户询问进户线零线、地线断开后能否使用及零线位是否有电，强调实践检验；后称“逗你玩儿的”，并表示感动",
         "summarizedCount": 280
       }
     ],
@@ -1853,7 +1853,7 @@
   ],
   "memory": {
     "version": 1,
-    "updatedAt": 1798717490861,
+    "updatedAt": 1798717612564,
     "nodes": [
       {
         "id": "mc0dnswj",
@@ -1883,7 +1883,7 @@
         "createdAt": 1796483729502,
         "updatedAt": 1796483729502,
         "hits": 0,
-        "lastAccessAt": 1798717490861
+        "lastAccessAt": 1798717612564
       },
       {
         "id": "mlqh8nnf",
@@ -2003,7 +2003,7 @@
         "createdAt": 1796483737360,
         "updatedAt": 1797086514188,
         "hits": 1,
-        "lastAccessAt": 1798717490861
+        "lastAccessAt": 1798717612564
       },
       {
         "id": "mmcmvdrb",
@@ -2438,7 +2438,7 @@
         "createdAt": 1797086507796,
         "updatedAt": 1797086507796,
         "hits": 0,
-        "lastAccessAt": 1798717490861
+        "lastAccessAt": 1798717612564
       },
       {
         "id": "m1s7mntwf",
@@ -3023,7 +3023,7 @@
         "createdAt": 1797086549575,
         "updatedAt": 1797086549575,
         "hits": 0,
-        "lastAccessAt": 1798717490861
+        "lastAccessAt": 1798717612564
       },
       {
         "id": "m9qprhhf",
@@ -3219,7 +3219,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798717490861
+        "lastAccessAt": 1798717612564
       },
       {
         "id": "m1qe04ldi",
@@ -3249,7 +3249,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798717490861
+        "lastAccessAt": 1798717612564
       },
       {
         "id": "mb8m0knl",
@@ -3544,8 +3544,8 @@
   },
   "affect": {
     "version": 1,
-    "updatedAt": 1798717491311,
-    "lastChatAt": 1798717489976,
+    "updatedAt": 1798717613080,
+    "lastChatAt": 1798717611794,
     "sessionStartedAt": 1797134060674,
     "emotion": {
       "joy": 27,
@@ -3556,22 +3556,6 @@
       "shy": 1
     },
     "curve": [
-      {
-        "t": 1798207142957,
-        "v": 69
-      },
-      {
-        "t": 1798207244648,
-        "v": 69
-      },
-      {
-        "t": 1798207258513,
-        "v": 69
-      },
-      {
-        "t": 1798207274002,
-        "v": 69
-      },
       {
         "t": 1798207305620,
         "v": 69
@@ -3794,6 +3778,22 @@
       },
       {
         "t": 1798717491311,
+        "v": 70
+      },
+      {
+        "t": 1798717531262,
+        "v": 70
+      },
+      {
+        "t": 1798717548988,
+        "v": 70
+      },
+      {
+        "t": 1798717587107,
+        "v": 70
+      },
+      {
+        "t": 1798717613080,
         "v": 70
       }
     ]

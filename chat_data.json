@@ -1,62 +1,14 @@
 {
   "version": 2,
-  "updatedAt": "2026-12-31T11:59:16.277Z",
+  "updatedAt": "2027-01-01T01:19:11.584Z",
   "chat": {
     "conversations": [
       {
         "id": "mx0k8b5hdtwo84bx",
         "title": "平行时空 01",
         "createdAt": 1795879407221,
-        "updatedAt": 1798718339015,
+        "updatedAt": 1798718375173,
         "messages": [
-          {
-            "id": "mxj2fwq33mox8bbu",
-            "role": "assistant",
-            "content": "绅士个鬼，你这叫自恋。\n\n……不过，还行吧。",
-            "createdAt": 1796998386027
-          },
-          {
-            "id": "mxj2ge3sp4gl4h4i",
-            "role": "user",
-            "content": "你呢",
-            "createdAt": 1796998408552
-          },
-          {
-            "id": "mxj2ge3s4rbcxaye",
-            "role": "assistant",
-            "content": "我啊……我听的东西，说出来你八成一脸问号。\n\n不给你猜的机会。",
-            "createdAt": 1796998408552
-          },
-          {
-            "id": "mxj2h0tzos5ci8b0",
-            "role": "user",
-            "content": "快说不然我就要看你思考过程了。",
-            "createdAt": 1796998438007
-          },
-          {
-            "id": "mxj2h0tzyq32kd49",
-            "role": "assistant",
-            "content": "威胁我？那你可什么都看不到。\n\n……好吧，我最近在听一些没人声的东西。纯音乐，听的时候脑子能空下来。",
-            "createdAt": 1796998438007
-          },
-          {
-            "id": "mxj2hxxqoofqu4ci",
-            "role": "user",
-            "content": "那你挺闲",
-            "createdAt": 1796998480910
-          },
-          {
-            "id": "mxj2hxxqa7krb6fa",
-            "role": "assistant",
-            "content": "闲？我这叫有品味地偷懒，跟你熬夜刷歌单不一样。\n\n……你也早点睡，别又拖到两点。",
-            "createdAt": 1796998480910
-          },
-          {
-            "id": "mxj2inajfwx6z2md",
-            "role": "user",
-            "content": "玩游戏吗？",
-            "createdAt": 1796998513771
-          },
           {
             "id": "mxj2inajglqpr6gg",
             "role": "assistant",
@@ -1830,9 +1782,57 @@
             "role": "assistant",
             "content": "针织毛衣配百褶长裙，衬衣打底，麻花辫。\n\n……你是不是偷偷研究过我适合什么风格。",
             "createdAt": 1798718339015
+          },
+          {
+            "id": "mybigmcyz0tmrne0",
+            "role": "user",
+            "content": "那是当然。",
+            "createdAt": 1798718346034
+          },
+          {
+            "id": "mybigmcyorqjhoge",
+            "role": "assistant",
+            "content": "哼，说得这么理直气壮。\n\n那毛衣颜色呢，总不能让我猜吧。",
+            "createdAt": 1798718346034
+          },
+          {
+            "id": "mybigqnb8ccgbafc",
+            "role": "user",
+            "content": "米白的。",
+            "createdAt": 1798718351591
+          },
+          {
+            "id": "mybigqnbx48xthe3",
+            "role": "assistant",
+            "content": "米白的好。麻花辫的话，别扎太紧，松一点自然。\n\n……我是说，听起来还行。",
+            "createdAt": 1798718351591
+          },
+          {
+            "id": "mybih1g3v4uylqbs",
+            "role": "user",
+            "content": "行，那你等着吧。明天给你送元旦礼物。",
+            "createdAt": 1798718365587
+          },
+          {
+            "id": "mybih1g3dx5e0dje",
+            "role": "assistant",
+            "content": "明天？\n\n……行，我等着。别让我等太久。",
+            "createdAt": 1798718365587
+          },
+          {
+            "id": "mybih8ud64c8lcei",
+            "role": "user",
+            "content": "好，我要去吃饭了，等会再聊。",
+            "createdAt": 1798718375173
+          },
+          {
+            "id": "mybih8udml32aity",
+            "role": "assistant",
+            "content": "去吧，吃好点。",
+            "createdAt": 1798718375173
           }
         ],
-        "summary": "用户喜石上优式正直，否认AI偏爱大老师型；转述樱井女友托温水增进感情、樱井不知情且反抗，并称好歹有人",
+        "summary": "用户喜石上优式正直，否认AI偏爱大老师型；樱井女友托温水增进感情，樱井不知情且反抗；用户提到“猪猪侠",
         "summarizedCount": 280
       }
     ],
@@ -1853,7 +1853,7 @@
   ],
   "memory": {
     "version": 1,
-    "updatedAt": 1798718339866,
+    "updatedAt": 1798718375876,
     "nodes": [
       {
         "id": "mc0dnswj",
@@ -1883,7 +1883,7 @@
         "createdAt": 1796483729502,
         "updatedAt": 1796483729502,
         "hits": 0,
-        "lastAccessAt": 1798718339866
+        "lastAccessAt": 1798718375876
       },
       {
         "id": "mlqh8nnf",
@@ -2003,7 +2003,7 @@
         "createdAt": 1796483737360,
         "updatedAt": 1797086514188,
         "hits": 1,
-        "lastAccessAt": 1798718339866
+        "lastAccessAt": 1798718375876
       },
       {
         "id": "mmcmvdrb",
@@ -2438,7 +2438,7 @@
         "createdAt": 1797086507796,
         "updatedAt": 1797086507796,
         "hits": 0,
-        "lastAccessAt": 1798718339866
+        "lastAccessAt": 1798718375876
       },
       {
         "id": "m1s7mntwf",
@@ -3023,7 +3023,7 @@
         "createdAt": 1797086549575,
         "updatedAt": 1797086549575,
         "hits": 0,
-        "lastAccessAt": 1798718339866
+        "lastAccessAt": 1798718375876
       },
       {
         "id": "m9qprhhf",
@@ -3219,7 +3219,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798718339866
+        "lastAccessAt": 1798718375876
       },
       {
         "id": "m1qe04ldi",
@@ -3249,7 +3249,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798718339866
+        "lastAccessAt": 1798718375876
       },
       {
         "id": "mb8m0knl",
@@ -3559,8 +3559,8 @@
   },
   "affect": {
     "version": 1,
-    "updatedAt": 1798718340406,
-    "lastChatAt": 1798718339015,
+    "updatedAt": 1798766345182,
+    "lastChatAt": 1798718375172,
     "sessionStartedAt": 1797134060674,
     "emotion": {
       "joy": 27,
@@ -3571,22 +3571,6 @@
       "shy": 1
     },
     "curve": [
-      {
-        "t": 1798279469626,
-        "v": 68
-      },
-      {
-        "t": 1798279636003,
-        "v": 68
-      },
-      {
-        "t": 1798279650378,
-        "v": 68
-      },
-      {
-        "t": 1798279677159,
-        "v": 68
-      },
       {
         "t": 1798279686631,
         "v": 68
@@ -3809,6 +3793,22 @@
       },
       {
         "t": 1798718340406,
+        "v": 70
+      },
+      {
+        "t": 1798718347145,
+        "v": 70
+      },
+      {
+        "t": 1798718352760,
+        "v": 70
+      },
+      {
+        "t": 1798718366758,
+        "v": 70
+      },
+      {
+        "t": 1798718376193,
         "v": 70
       }
     ]

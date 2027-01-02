@@ -1,26 +1,14 @@
 {
   "version": 2,
-  "updatedAt": "2027-01-02T01:30:17.021Z",
+  "updatedAt": "2027-01-02T01:30:51.751Z",
   "chat": {
     "conversations": [
       {
         "id": "mx0k8b5hdtwo84bx",
         "title": "平行时空 01",
         "createdAt": 1795879407221,
-        "updatedAt": 1798853410664,
+        "updatedAt": 1798853445468,
         "messages": [
-          {
-            "id": "mxj2pkdy66q6acl9",
-            "role": "assistant",
-            "content": "删了正好，省得你天天惦记让我出图。\n\n……不过你要是真想看，那就自己想。",
-            "createdAt": 1796998836598
-          },
-          {
-            "id": "mxj2q5jnm7iax19m",
-            "role": "user",
-            "content": "好吧",
-            "createdAt": 1796998864019
-          },
           {
             "id": "mxj2q5jnkwa422br",
             "role": "assistant",
@@ -1832,9 +1820,21 @@
             "role": "assistant",
             "content": "工厂？\n\n你这手笔，比毛衣大多了。",
             "createdAt": 1798853410654
+          },
+          {
+            "id": "mydqw9qzg3iwwdcu",
+            "role": "user",
+            "content": "厉害吧。马上就要做好了，做好了给你看一眼。",
+            "createdAt": 1798853445467
+          },
+          {
+            "id": "mydqw9qzvnyg4ayb",
+            "role": "assistant",
+            "content": "行，我等着开眼。\n\n……别做太丑啊。",
+            "createdAt": 1798853445467
           }
         ],
-        "summary": "用户故乡大东北；喜石上优式正直，否认AI偏爱大老师型；樱井女友托温水增感情，樱井不知情且反抗；提过“",
+        "summary": "用户故乡大东北，喜石上优式正直，否认偏爱大老师型；樱井女友托温水增感情，樱井不知反抗；用户直言懒得猜",
         "summarizedCount": 280
       }
     ],
@@ -1855,7 +1855,7 @@
   ],
   "memory": {
     "version": 1,
-    "updatedAt": 1798853412614,
+    "updatedAt": 1798853446024,
     "nodes": [
       {
         "id": "mc0dnswj",
@@ -1885,7 +1885,7 @@
         "createdAt": 1796483729502,
         "updatedAt": 1796483729502,
         "hits": 0,
-        "lastAccessAt": 1798853411829
+        "lastAccessAt": 1798853446024
       },
       {
         "id": "mlqh8nnf",
@@ -2005,7 +2005,7 @@
         "createdAt": 1796483737360,
         "updatedAt": 1797086514188,
         "hits": 1,
-        "lastAccessAt": 1798853411829
+        "lastAccessAt": 1798853446024
       },
       {
         "id": "mmcmvdrb",
@@ -2440,7 +2440,7 @@
         "createdAt": 1797086507796,
         "updatedAt": 1797086507796,
         "hits": 0,
-        "lastAccessAt": 1798853411829
+        "lastAccessAt": 1798853446024
       },
       {
         "id": "m1s7mntwf",
@@ -3025,7 +3025,7 @@
         "createdAt": 1797086549575,
         "updatedAt": 1797086549575,
         "hits": 0,
-        "lastAccessAt": 1798853411829
+        "lastAccessAt": 1798853446024
       },
       {
         "id": "m9qprhhf",
@@ -3221,7 +3221,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798853411829
+        "lastAccessAt": 1798853446024
       },
       {
         "id": "m1qe04ldi",
@@ -3251,7 +3251,7 @@
         "createdAt": 1797086559456,
         "updatedAt": 1797086559456,
         "hits": 0,
-        "lastAccessAt": 1798853411829
+        "lastAccessAt": 1798853446024
       },
       {
         "id": "mb8m0knl",
@@ -3576,8 +3576,8 @@
   },
   "affect": {
     "version": 1,
-    "updatedAt": 1798853412610,
-    "lastChatAt": 1798853410650,
+    "updatedAt": 1798853446534,
+    "lastChatAt": 1798853445467,
     "sessionStartedAt": 1797134060674,
     "emotion": {
       "joy": 27,
@@ -3588,10 +3588,6 @@
       "shy": 2
     },
     "curve": [
-      {
-        "t": 1798282078192,
-        "v": 68
-      },
       {
         "t": 1798282560270,
         "v": 68
@@ -3826,6 +3822,10 @@
       },
       {
         "t": 1798853412610,
+        "v": 70
+      },
+      {
+        "t": 1798853446534,
         "v": 70
       }
     ]
